@@ -16,14 +16,13 @@ def update_debtors_account():
 		return
 
 	user_roles = frappe.get_roles()
-	portal_settings = frappe.get_single("Portal Settings")
-	default_role = portal_settings.default_role
+	default_role = frappe.get_website_settings("default_signup_role")
 
 	if default_role not in ["Customer", "Supplier"]:
 		return
 
-	if portal_settings.default_role and portal_settings.default_role in user_roles:
-		doc_type = portal_settings.default_role
+	if default_role in user_roles:
+		doc_type = default_role
 
 	if not doc_type:
 		return
