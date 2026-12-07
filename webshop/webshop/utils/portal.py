@@ -1,6 +1,7 @@
 import frappe
 from erpnext.portal.utils import create_customer_or_supplier
 from frappe.utils.nestedset import get_root_of
+from frappe.website.doctype.website_settings.website_settings import get_signup_roles
 
 from webshop.webshop.doctype.webshop_settings.webshop_settings import (
 	get_shopping_cart_settings,
@@ -15,21 +16,10 @@ def update_debtors_account():
 	if frappe.db.get_value("User", user, "user_type") != "Website User":
 		return
 
-	user_roles = frappe.get_roles()
-	portal_settings = frappe.get_single("Portal Settings")
-	default_role = portal_settings.default_role
-
-	if default_role not in ["Customer", "Supplier"]:
+	if "Customer" not in get_signup_roles() or "Customer" not in frappe.get_roles():
 		return
 
-	if portal_settings.default_role and portal_settings.default_role in user_roles:
-		doc_type = portal_settings.default_role
-
-	if not doc_type:
-		return
-
-	if doc_type != "Customer":
-		return
+	doc_type = "Customer"
 
 	if frappe.db.exists(doc_type, user):
 		party = frappe.get_doc(doc_type, user)
