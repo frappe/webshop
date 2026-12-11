@@ -537,18 +537,45 @@ def set_taxes(quotation, cart_settings):
 	tax_service.append_taxes_from_item_tax_template()
 
 
+def _party_from_contact(contact):
+	"""Return (doctype, name) for the first Customer/Supplier this contact links."""
+	for link in contact.get("links") or []:
+		if link.link_doctype in ("Customer", "Supplier"):
+			return link.link_doctype, link.link_name
+	return None
+
+
+def _get_billing_party(user):
+	"""Find the party the shopping cart belongs to.
+
+	A user can have several Contacts (e.g. one linked to a Warehouse for stock
+	operations). get_contact_name() returns just one of them, so the cart could
+	end up keyed to a Warehouse: place_order then fails when the Sales Order is
+	created without a Customer ("Value missing for Sales Order: Customer").
+	Prefer any contact that links a Customer/Supplier.
+	"""
+	candidates = []
+	contact_name = get_contact_name(user)
+	if contact_name:
+		candidates.append(contact_name)
+	for name in frappe.get_all("Contact", filters={"email_id": user}, pluck="name"):
+		if name not in candidates:
+			candidates.append(name)
+
+	for name in candidates:
+		contact = frappe.get_doc("Contact", name)
+		party = _party_from_contact(contact)
+		if party:
+			return party
+
+	return None
+
+
 def get_party(user=None):
 	if not user:
 		user = frappe.session.user
 
-	contact_name = get_contact_name(user)
-	party = None
-
-	if contact_name:
-		contact = frappe.get_doc("Contact", contact_name)
-		if contact.links:
-			party_doctype = contact.links[0].link_doctype
-			party = contact.links[0].link_name
+	party = _get_billing_party(user)
 
 	cart_settings = frappe.get_cached_doc("Webshop Settings")
 
@@ -558,13 +585,13 @@ def get_party(user=None):
 		debtors_account = get_debtors_account(cart_settings)
 
 	if party:
-		doc = frappe.get_doc(party_doctype, party)
-		if doc.doctype in ["Customer", "Supplier"]:
-			if not frappe.db.exists("Portal User", {"parent": doc.name, "user": user}):
-				doc.append("portal_users", {"user": user})
-				doc.flags.ignore_permissions = True
-				doc.flags.ignore_mandatory = True
-				doc.save()
+		party_doctype, party_name = party
+		doc = frappe.get_doc(party_doctype, party_name)
+		if not frappe.db.exists("Portal User", {"parent": doc.name, "user": user}):
+			doc.append("portal_users", {"user": user})
+			doc.flags.ignore_permissions = True
+			doc.flags.ignore_mandatory = True
+			doc.save()
 
 		return doc
 
