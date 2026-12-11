@@ -231,6 +231,10 @@ class ProductQuery:
 				# update/mutate item and discount_list objects
 				self.get_price_discount_info(item, product_info["price"], discount_list)
 
+			item.sold_out = bool(
+				frappe.get_cached_value("Website Item", {"item_code": item.item_code}, "sold_out")
+			)
+
 			if self.settings.show_stock_availability:
 				self.get_stock_availability(item)
 

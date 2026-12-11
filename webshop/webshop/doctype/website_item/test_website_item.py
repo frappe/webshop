@@ -282,6 +282,27 @@ class TestWebsiteItem(unittest.TestCase):
 		# tear down
 		frappe.set_user("Administrator")
 
+	def test_sold_out_flag_in_product_info(self):
+		"""Sold Out on the Website Item must surface in the product info used by the item page."""
+		item_code = "Test Mobile Phone"
+		user = frappe.session.user
+		frappe.set_user("Administrator")
+
+		create_regular_web_item()
+		data = get_product_info_for_website(item_code, skip_quotation_creation=True)
+		self.assertFalse(data.product_info.get("sold_out"))
+
+		frappe.db.set_value("Website Item", {"item_code": item_code}, "sold_out", 1)
+		frappe.clear_cache()
+		data = get_product_info_for_website(item_code, skip_quotation_creation=True)
+		self.assertTrue(data.product_info.get("sold_out"))
+
+		# tear down
+		frappe.db.set_value("Website Item", {"item_code": item_code}, "sold_out", 0)
+		frappe.get_cached_doc("Website Item", {"item_code": item_code}).delete()
+		frappe.clear_cache()
+		frappe.set_user(user)
+
 	def test_website_item_stock_when_out_of_stock(self):
 		"""
 		Check if stock details are fetched correctly for empty inventory when:

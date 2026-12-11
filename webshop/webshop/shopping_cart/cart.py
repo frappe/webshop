@@ -193,6 +193,9 @@ def update_cart(item_code, qty, additional_notes=None, with_items=False):
 			empty_card = True
 
 	else:
+		if frappe.get_cached_value("Website Item", {"item_code": item_code}, "sold_out"):
+			frappe.throw(_("{0} is sold out.").format(item_code))
+
 		warehouse = frappe.get_cached_value("Website Item", {"item_code": item_code}, "website_warehouse")
 
 		quotation_items = quotation.get("items", {"item_code": item_code})
