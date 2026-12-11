@@ -142,6 +142,9 @@ def place_order():
 
 	if not cint(cart_settings.allow_items_not_in_stock):
 		for item in sales_order.get("items"):
+			if frappe.get_cached_value("Website Item", {"item_code": item.item_code}, "sold_out"):
+				frappe.throw(_("{0} is sold out.").format(item.item_code))
+
 			item.warehouse = frappe.db.get_value(
 				"Website Item", {"item_code": item.item_code}, "website_warehouse"
 			)
