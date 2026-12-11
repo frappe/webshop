@@ -204,6 +204,57 @@ class TestShoppingCart(unittest.TestCase):
 		frappe.render_template("templates/includes/cart/cart_items.html", cart)
 
 	@change_settings("Webshop Settings", {"save_quotations_as_draft": 1})
+	def test_get_party_prefers_customer_contact_over_warehouse(self):
+		'''A user with a warehouse-linked contact and a customer-linked contact must
+		get the Customer: keying the cart to the Warehouse makes place_order fail
+		with "Value missing for Sales Order: Customer".'''
+		user = "test_multi_party@example.com"
+		frappe.set_user("Administrator")
+		if not frappe.db.exists("User", user):
+			frappe.get_doc(
+				{
+					"doctype": "User",
+					"email": user,
+					"first_name": "Multi Party Test",
+					"user_type": "Website User",
+				}
+			).insert(ignore_permissions=True)
+		customer = frappe.get_doc(
+			{
+				"doctype": "Customer",
+				"customer_name": "Multi Party Test Customer",
+				"customer_type": "Individual",
+			}
+		).insert(ignore_permissions=True)
+		warehouse = frappe.get_all("Warehouse", limit=1, pluck="name")[0]
+		warehouse_contact = frappe.get_doc(
+			{
+				"doctype": "Contact",
+				"first_name": "Multi Party Test",
+				"email_ids": [{"email_id": user, "is_primary": 1}],
+				"links": [{"link_doctype": "Warehouse", "link_name": warehouse}],
+			}
+		).insert(ignore_permissions=True)
+		customer_contact = frappe.get_doc(
+			{
+				"doctype": "Contact",
+				"first_name": "Multi Party Test",
+				"email_ids": [{"email_id": user}],
+				"links": [{"link_doctype": "Customer", "link_name": customer.name}],
+			}
+		).insert(ignore_permissions=True)
+
+		party = get_party(user)
+
+		self.assertEqual(party.doctype, "Customer")
+		self.assertEqual(party.name, customer.name)
+
+		# tear down
+		customer_contact.delete(ignore_permissions=True)
+		warehouse_contact.delete(ignore_permissions=True)
+		customer.delete(ignore_permissions=True)
+		frappe.db.rollback()
+
 	def test_cart_without_checkout_and_draft_quotation(self):
 		"Test impact of 'save_quotations_as_draft' checkbox."
 		frappe.local.shopping_cart_settings = None
