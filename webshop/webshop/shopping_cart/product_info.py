@@ -61,6 +61,7 @@ def get_product_info_for_website(item_code, skip_quotation_creation=False):
 		"qty": 0,
 		"uom": frappe.db.get_value("Item", item_code, "stock_uom"),
 		"sales_uom": frappe.db.get_value("Item", item_code, "sales_uom"),
+		"sold_out": bool(frappe.get_cached_value("Website Item", {"item_code": item_code}, "sold_out")),
 	}
 
 	if stock_status:
