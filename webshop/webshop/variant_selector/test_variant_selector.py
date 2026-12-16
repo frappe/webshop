@@ -1,7 +1,7 @@
 import frappe
 from erpnext.controllers.item_variant import create_variant
 from erpnext.stock.doctype.item.test_item import make_item
-from frappe.tests.utils import FrappeTestCase
+from frappe.tests import IntegrationTestCase
 
 from webshop.webshop.doctype.webshop_settings.test_webshop_settings import (
 	setup_webshop_settings,
@@ -12,7 +12,7 @@ from webshop.webshop.variant_selector.utils import get_next_attribute_and_values
 test_dependencies = ["Item"]
 
 
-class TestVariantSelector(FrappeTestCase):
+class TestVariantSelector(IntegrationTestCase):
 	@classmethod
 	def setUpClass(cls):
 		super().setUpClass()

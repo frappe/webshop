@@ -2,7 +2,7 @@
 # License: GNU General Public License v3. See license.txt
 
 import frappe
-from frappe.utils import flt
+from frappe.utils import flt, get_email_address
 
 from webshop.webshop.doctype.item_review.item_review import get_customer
 from webshop.webshop.shopping_cart.product_info import get_product_info_for_website
@@ -56,7 +56,7 @@ class ProductQuery:
 		"""
 		# track if discounts included in field filters
 		self.filter_with_discount = bool(fields.get("discount"))
-		result, discount_list, website_item_groups, cart_items, count = [], [], [], [], 0
+		result, discount_list, cart_items, count = [], [], [], 0
 
 		if fields:
 			self.build_fields_filters(fields)
@@ -290,7 +290,7 @@ class ProductQuery:
 				fields=["name"],
 				filters={
 					"party_name": customer,
-					"contact_email": frappe.session.user,
+					"contact_email": get_email_address(),
 					"order_type": "Shopping Cart",
 					"docstatus": 0,
 				},
