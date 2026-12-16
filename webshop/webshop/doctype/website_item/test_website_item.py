@@ -542,7 +542,7 @@ def make_web_pricing_rule(**kwargs):
 
 
 def create_user_and_customer_if_not_exists(email, first_name=None):
-	if frappe.db.exists("User", email):
+	if frappe.db.exists("User", {"email": email}):
 		return
 
 	frappe.get_doc(
