@@ -239,7 +239,7 @@ class TestShoppingCart(unittest.TestCase):
 			"order_type": "Shopping Cart",
 			"party_name": get_party(frappe.session.user).name,
 			"docstatus": 0,
-			"contact_email": frappe.session.user,
+			"contact_email": get_email_address(),
 			"selling_price_list": "_Test Price List Rest of the World",
 			"currency": "USD",
 			"taxes_and_charges": "_Test Tax 1 - _TC",
@@ -327,7 +327,7 @@ class TestShoppingCart(unittest.TestCase):
 			frappe.delete_doc("Quotation", quotation, ignore_permissions=True, force=True)
 
 	def create_user_if_not_exists(self, email, first_name=None):
-		if frappe.db.exists("User", email):
+		if frappe.db.exists("User", {"email": email}):
 			return
 
 		user = frappe.get_doc(
