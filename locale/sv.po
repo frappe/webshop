@@ -1,0 +1,1538 @@
+# Swedish translations for Frappe Webshop.
+# Copyright (C) 2026 Frappe Technologies Pvt. Ltd.
+# This file is distributed under the same license as the Frappe Webshop project.
+# Semso Mahmutovic <semso@mail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Frappe Webshop VERSION\n"
+"Report-Msgid-Bugs-To: contact@frappe.io\n"
+"POT-Creation-Date: 2026-11-27 20:09+0000\n"
+"PO-Revision-Date: 2026-11-28 09:17+0100\n"
+"Last-Translator: Semso Mahmutovic <semso@mail.com>\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
+"Generated-By: webshop string extraction\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#: webshop/public/js/override/item.js webshop/templates/pages/order.html
+msgid "Actions"
+msgstr "Åtgärder"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Add a new address"
+msgstr "Lägg till Adress"
+
+#: webshop/templates/includes/cart/cart_items.html
+msgid "Add notes"
+msgstr "Lägg till Anteckningar"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Add Section with Tabs"
+msgstr "Lägg till Sektion med Flikar"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+#: webshop/templates/generators/item/item_add_to_cart.html
+#: webshop/templates/generators/item/item_configure.js
+msgid "Add to Cart"
+msgstr "Lägg till Kundkorg"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "Add to Quote"
+msgstr "Lägg till Offert"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Add-ons"
+msgstr "Tillägg"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Address Line 1"
+msgstr "Adressrad 1"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Address Line 2"
+msgstr "Adressrad 2"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Address Title"
+msgstr "Adress Benämning"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Address Type"
+msgstr "Adress Typ"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Advanced Display Content"
+msgstr "Avancerad Visning Innehåll"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "After payment completion redirect user to selected page."
+msgstr "Skicka användare till vald sida efter genomförd betalning."
+
+#: webshop/webshop/doctype/override_doctype/item_group.py
+#: webshop/www/all-products/index.html
+msgid "All Products"
+msgstr "Alla Artiklar"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Allow items not in stock to be added to cart"
+msgstr "Tillåt ej på Lager Artiklar läggas till i Kundkorg"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Allow Non Website Items in Cart Quotation"
+msgstr "Tillåt Ej Webbshop Artiklar i Kundkorg Offerter"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Already Published"
+msgstr "Redan Publicerad"
+
+#: webshop/templates/pages/order.html
+msgid "Amount"
+msgstr "Belopp"
+
+#: webshop/templates/includes/order/order_taxes.html
+msgid "Applied Coupon Code"
+msgstr "Använd Kupongkod"
+
+#: webshop/templates/pages/cart.html
+msgid "Apply"
+msgstr "Tillämpa"
+
+#: webshop/templates/pages/order.html
+msgid "Attachments"
+msgstr "Bilagor"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Attributes"
+msgstr "Egenskaper"
+
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "Available Offers"
+msgstr "Erbjudande"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "Available on backorder"
+msgstr "Tillgängligt på Restorder"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Billing Address"
+msgstr "Faktura Adress"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Billing Address is same as Shipping Address"
+msgstr "Faktura Adress är Leverans Adress"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Brand"
+msgstr "Märke"
+
+#: webshop/templates/includes/product_page.js
+msgid "Cannot find a matching Item. Please select some other value for {0}."
+msgstr "Kan inte hitta passande Artikel. Välj ny värde för {0}."
+
+#: webshop/webshop/crud_events/item/validate_duplicate_website_item.py
+#: webshop/webshop/doctype/override_doctype/item.py
+msgid "Cannot Merge"
+msgstr "Kan inte Slå Samman"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 1"
+msgstr "Kort 1"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 10"
+msgstr "Kort 10"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 11"
+msgstr "Kort 11"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 12"
+msgstr "Kort 12"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 2"
+msgstr "Kort 2"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 3"
+msgstr "Kort 3"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 4"
+msgstr "Kort 4"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 5"
+msgstr "Kort 5"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 6"
+msgstr "Kort 6"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 7"
+msgstr "Kort 7"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 8"
+msgstr "Kort 8"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Card 9"
+msgstr "Kort 9"
+
+#: webshop/public/js/shopping_cart.js
+#: webshop/templates/includes/cart/cart_dropdown.html
+msgid "Cart is Empty"
+msgstr "Kundkorg är Tom"
+
+#: webshop/public/js/product_ui/search.js
+msgid "Categories"
+msgstr "Kategorier"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Centre"
+msgstr "Centrerad"
+
+#: webshop/templates/includes/cart/address_card.html
+msgid "Change"
+msgstr "Ändra"
+
+#: webshop/templates/includes/cart/cart_dropdown.html
+msgid "Checkout"
+msgstr "Kassa"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Checkout Settings"
+msgstr "Kassa Inställningar"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "City/Town"
+msgstr "Stad/Ort"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Clear"
+msgstr "Rensa"
+
+#: webshop/templates/generators/item_group.html
+#: webshop/www/all-products/index.html
+msgid "Clear All"
+msgstr "Rensa Alla"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Clear Values"
+msgstr "Rensa Värden"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Clear values"
+msgstr "Rensa Värden"
+
+#: webshop/templates/generators/item/item_image.html
+msgid "Close"
+msgstr "Stäng"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Comment"
+msgstr "Kommentar"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Company"
+msgstr "Bolag"
+
+#: webshop/templates/generators/item/item_inquiry.html
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Contact Us"
+msgstr "Kontakta Oss"
+
+#: webshop/webshop/doctype/website_item_tabbed_section/website_item_tabbed_section.json
+msgid "Content"
+msgstr "Innehåll"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Content Align"
+msgstr "Innehåll Justering"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Continue Selection"
+msgstr "Fortsätt Välja"
+
+#: webshop/templates/pages/cart.html
+msgid "Continue Shopping"
+msgstr "Fortsätt Handla"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Copy From Item Group"
+msgstr "Kopiera från Artikel Grupp"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Country"
+msgstr "Land"
+
+#: webshop/templates/includes/cart/coupon_code.html
+msgid "Coupon code"
+msgstr "Kupongkod"
+
+#: webshop/templates/includes/cart/cart_payment_summary.html
+msgid "Coupons"
+msgstr "Kuponger"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Customer"
+msgstr "Kund"
+
+#: webshop/templates/generators/item/item_reviews.html
+#: webshop/templates/pages/customer_reviews.html
+msgid "Customer Reviews"
+msgstr "Kund Recensioner"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Dark"
+msgstr "Mörk"
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Debtors ({0})"
+msgstr "Kundfordringar ({0})"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Default Customer Group"
+msgstr "Standard Kund Grupp"
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Description"
+msgstr "Beskrivning"
+
+#: webshop/public/js/product_ui/views.js
+msgid "Discounts"
+msgstr "Rabatter"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Display Additional Information"
+msgstr "Visa Extra Information"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Display Images"
+msgstr "Visning Bilder"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Display Information"
+msgstr "Visning Information"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Display Settings"
+msgstr "Visning Inställningar"
+
+#: webshop/www/shop-by-category/index.py
+msgid "DocType {} not found"
+msgstr "Dokument Typ {} hittades inte"
+
+#: webshop/templates/includes/cart/address_card.html
+#: webshop/templates/includes/cart/address_picker_card.html
+msgid "Edit"
+msgstr "Redigera"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Email"
+msgstr "E-post"
+
+#: webshop/templates/pages/wishlist.html
+msgid "Empty Cart"
+msgstr "Tom Kundkorg"
+
+#: webshop/templates/pages/cart.html
+msgid "Empty State"
+msgstr "Tom"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Attribute Filters"
+msgstr "Aktivera Egenskap Filter"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Checkout"
+msgstr "Aktivera Kassa"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Field Filters (Categories)"
+msgstr "Aktivera Fält Filter (Kategori)"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Recommendations"
+msgstr "Aktivera Rekommendationer"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Redisearch"
+msgstr "Aktivera Redisearch"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Reviews and Ratings"
+msgstr "Aktivera Recensioner och Bedömning"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Shopping Cart"
+msgstr "Aktivera Kundkorg"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Variant Selection"
+msgstr "Aktivera Variant Val"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Enable Wishlist"
+msgstr "Aktivera Önskelista"
+
+#: webshop/webshop/crud_events/tax_rule/validate_use_for_cart.py
+msgid ""
+"Enabling 'Use for Shopping Cart', as Shopping Cart is enabled\n"
+"            and there should be at least one Tax Rule for Shopping Cart"
+msgstr ""
+"Aktiverar 'Använd för Kundkorg' eftersom kundkorg är aktiverad och det måste "
+"finnas minst en moms regel för kundkorg"
+
+#: webshop/templates/pages/cart.html
+msgid "Enter coupon code"
+msgstr "Ange Kupongkod"
+
+#: webshop/templates/pages/order.html
+msgid "Enter Loyalty Points"
+msgstr "Ange Lojalitetspoäng"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Enter value betweeen {0} and {1}"
+msgstr "Ange värde mellan {0} och {1}"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+msgid "Explore"
+msgstr "Utforska"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+#: webshop/webshop/web_template/product_card/product_card.json
+msgid "Featured"
+msgstr "Utvalda"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid ""
+"Filter Fields Row #{0}: Fieldname {1} must be of type 'Link' or 'Table "
+"MultiSelect'"
+msgstr ""
+"Rad #{0} för filterfält: Fältnamn {1} måste vara av typen 'Länk' eller "
+"'Tabell flerval'"
+
+#: webshop/templates/generators/item_group.html
+#: webshop/www/all-products/index.html
+msgid "Filters"
+msgstr "Filter"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Filters and Categories"
+msgstr "Filter och Kategorier"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.js
+msgid "Follow these steps to create a landing page for your store"
+msgstr "Följ dessa steg för att skapa startsida för din butik"
+
+#: webshop/templates/includes/cart/cart_items.html
+msgid "FREE"
+msgstr "GRATIS"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Full Name"
+msgstr "Namn"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+msgid "Go to Cart"
+msgstr "Öppna Kundkorg"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+msgid "Go to Quote"
+msgstr "Gå till Offert"
+
+#: webshop/templates/includes/cart/cart_payment_summary.html
+#: webshop/templates/includes/order/order_taxes.html
+msgid "Grand Total"
+msgstr "Totalt Belopp"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Guest Display Settings"
+msgstr "Gäst Visning Inställningar"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Has Variants"
+msgstr "Har Varianter"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Headline"
+msgstr "Huvudrubrik"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Hero Slider"
+msgstr "Hero Bildspel"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Hide Price for Guest"
+msgstr "Dölj Pris för Gäster"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Hide Variants"
+msgstr "Dölj Varianter"
+
+#: webshop/webshop/doctype/override_doctype/item_group.py
+#: webshop/www/all-products/index.py
+msgid "Home"
+msgstr "Hem"
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+msgid "Homepage Featured Product"
+msgstr "Hemsida Utvald Artikel"
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Image"
+msgstr "Bild"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Image Alternative Text"
+msgstr "Alternativ Bild Text"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Image Description"
+msgstr "Bild Beskrivning"
+
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Image View"
+msgstr "Visa Bild"
+
+#: webshop/public/js/product_ui/list.js
+#: webshop/templates/generators/item/item_add_to_cart.html
+#: webshop/templates/includes/product_page.js
+msgid "In stock"
+msgstr "I Lager"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid ""
+"Indicate that Item is available on backorder and not usually pre-stocked"
+msgstr ""
+"Ange att Artikel är tillgänglig som Restorder och vanligtvis inte Lager "
+"Artikel"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Invoices"
+msgstr "Fakturor"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Is Redisearch Loaded"
+msgstr "Är Redisearch Konfigurerad"
+
+#: webshop/templates/includes/cart/cart_dropdown.html
+#: webshop/templates/pages/cart.html webshop/templates/pages/order.html
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/item_review/item_review.json
+#: webshop/webshop/web_template/product_card/product_card.json
+msgid "Item"
+msgstr "Artikel"
+
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Item Card Group"
+msgstr "Artikel Kort Grupp"
+
+#: webshop/public/js/product_ui/list.js
+#: webshop/templates/generators/item/item_details.html
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Item Code"
+msgstr "Artikel Kod"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Item Code is required"
+msgstr "Artikel Kod erfordras"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Item Description"
+msgstr "Artikel Beskrivning"
+
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Item Details"
+msgstr "Artikel detaljer"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+#: webshop/webshop/web_template/product_category_cards/product_category_cards.json
+msgid "Item Group"
+msgstr "Artikel Grupp"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Item Image (if not slideshow)"
+msgstr "Artikel Bild (om inte bildspel)"
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Item Name"
+msgstr "Artikel Namn"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Item Review"
+msgstr "Artikel Recension"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Item Search Settings"
+msgstr "Artikel Sökning Inställningar"
+
+#: webshop/templates/pages/cart.html
+#: webshop/webshop/doctype/wishlist/wishlist.json
+msgid "Items"
+msgstr "Artiklar"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Items with higher ranking will be shown higher"
+msgstr "Artiklar med högre rangordning kommer att visas högre upp"
+
+#: webshop/templates/includes/cart/cart_payment_summary.html
+msgid "Items)"
+msgstr "Artiklar)"
+
+#: webshop/webshop/doctype/website_item_tabbed_section/website_item_tabbed_section.json
+msgid "Label"
+msgstr "Etikett"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Left"
+msgstr "Vänster"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Light"
+msgstr "Ljus"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid ""
+"Link to redirect Guest on actions that need login such as add to cart, "
+"wishlist, etc. <b>E.g.: /login</b>"
+msgstr ""
+"Länk dit gäster skickas vid åtgärder som erfordrar inloggning, till exempel "
+"Lägg i Kundkorg, önskelista m.m. <b>T.ex.: /login</b>"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "List this Item in multiple groups on the website."
+msgstr "Visa Artikel i flera Grupper i Webbshop."
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Loading..."
+msgstr "Laddar..."
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Login Required to View Products"
+msgstr "Inlogning Erfordras för att Visa Artiklar"
+
+#: webshop/templates/pages/order.html
+msgid "Loyalty Points"
+msgstr "Lojalitet Poäng"
+
+#: webshop/templates/pages/order.html
+msgid "Make Purchase Invoice"
+msgstr "Skapa Inköp Faktura"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Mandatory"
+msgstr "Erfordras"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Message"
+msgstr "Meddelande"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid "Missing"
+msgstr "Saknas"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid "Missing Currency"
+msgstr "Valuta Saknas"
+
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "More"
+msgstr "Mer"
+
+#: webshop/templates/includes/macros.html
+msgid "More details"
+msgstr "Fler Detaljer"
+
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+msgid "More Information"
+msgstr "Extra Information"
+
+#: webshop/templates/pages/product_search.html
+msgid "More..."
+msgstr "Mer..."
+
+#: webshop/templates/includes/macros.html
+msgid "Move to Cart"
+msgstr "Flytta till Kundkorg"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "My Account"
+msgstr "Mitt Konto"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Naming Series"
+msgstr "Namngivning Serie"
+
+#: webshop/templates/includes/cart/cart_items_total.html
+#: webshop/templates/includes/order/order_taxes.html
+msgid "Net Total"
+msgstr "Netto Totalt"
+
+#: webshop/templates/includes/cart/cart_payment_summary.html
+msgid "Net Total ("
+msgstr "Netto Totalt ("
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "New Address"
+msgstr "Ny Adress"
+
+#: webshop/public/js/product_ui/views.js
+#: webshop/webshop/web_template/hero_slider/hero_slider.html
+msgid "Next"
+msgstr "Nästa"
+
+#: webshop/public/js/product_ui/views.js
+#: webshop/www/all-products/not_found.html
+msgid "No products found"
+msgstr "Inga Artiklar hittades"
+
+#: webshop/templates/generators/item/item_reviews.html
+#: webshop/templates/pages/customer_reviews.html
+msgid "No Reviews"
+msgstr "Inga Recensioner"
+
+#: webshop/public/js/product_ui/search.js
+msgid "No searches yet."
+msgstr "Inga sökningar än."
+
+#: webshop/templates/includes/macros.html
+msgid "No values"
+msgstr "Inga Värden"
+
+#: webshop/templates/includes/product_page.js
+msgid "Not in stock"
+msgstr "Ej i Lager"
+
+#: webshop/templates/pages/order.py
+msgid "Not Permitted"
+msgstr "Ej Tillåtet"
+
+#: webshop/webshop/doctype/website_item/website_item_list.js
+msgid "Not Published"
+msgstr "Inte Publicerad"
+
+#: webshop/public/js/wishlist.js
+msgid "Note"
+msgstr "Anteckning"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+#: webshop/templates/includes/macros.html
+msgid "OFF"
+msgstr "RABATT"
+
+#: webshop/webshop/doctype/website_offer/website_offer.json
+msgid "Offer Details"
+msgstr "Erbjudande Detaljer"
+
+#: webshop/webshop/doctype/website_offer/website_offer.json
+msgid "Offer Subtitle"
+msgstr "Erbjudande Underbenämning"
+
+#: webshop/webshop/doctype/website_offer/website_offer.json
+msgid "Offer Title"
+msgstr "Erbjudande Benämning"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Offers"
+msgstr "Erbjudanden"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Offers to Display"
+msgstr "Erbjudanden att Visa"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "On Backorder"
+msgstr "På Restorder"
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Only {0} in Stock for item {1}"
+msgstr "Endast {0} i Lager för Artikel {1}"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Orders"
+msgstr "Ordrar"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Organization Name"
+msgstr "Organisation Namn"
+
+#: webshop/public/js/product_ui/grid.js webshop/public/js/product_ui/list.js
+#: webshop/templates/generators/item/item_add_to_cart.html
+#: webshop/templates/includes/macros.html
+msgid "Out of stock"
+msgstr "Slut i Lager"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Overall Rating"
+msgstr "Helhetsbetyg"
+
+#: webshop/templates/pages/cart.html
+msgid "Past Orders"
+msgstr "Tidigare Ordrar"
+
+#: webshop/templates/pages/cart.html
+msgid "Past Quotes"
+msgstr "Tidigare Offerter"
+
+#: webshop/templates/pages/order.html
+msgid "Pay"
+msgstr "Utbetalning"
+
+#: webshop/templates/pages/order.js
+msgid "Pay Remaining"
+msgstr "Betala Resterande Belopp"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Payment Gateway Account"
+msgstr "Betalning Port Konto"
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Payment Gateway Account not set"
+msgstr "Betalning Port Konto är inte angivet"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Payment Success Url"
+msgstr "Betalning Slutförd URL"
+
+#: webshop/templates/includes/cart/cart_payment_summary.html
+msgid "Payment Summary"
+msgstr "Betalning Översikt"
+
+#: webshop/templates/pages/order.html
+msgid "Pending"
+msgstr "Pågående"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Phone"
+msgstr "Telefon"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Phone Number"
+msgstr "Telefon Nummer"
+
+#: webshop/templates/includes/cart/place_order.html
+msgid "Place Order"
+msgstr "Skapa Order"
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Please enter a coupon code"
+msgstr "Ange Kupongkod"
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Please enter a valid coupon code"
+msgstr "Ange giltig Kupongkod"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Postal Code"
+msgstr "Postnummer"
+
+#: webshop/public/js/product_ui/views.js
+msgid "Prev"
+msgstr "Föregående"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.html
+msgid "Previous"
+msgstr "Föregående"
+
+#: webshop/templates/includes/cart/cart_dropdown.html
+msgid "Price"
+msgstr "Pris"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Price List"
+msgstr "Prislista"
+
+#: webshop/webshop/doctype/website_item/website_item.js
+msgid "Prices"
+msgstr "Priser"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Prices will not be shown if Price List is not set"
+msgstr "Priserna kommer inte att visas om Prislista inte är vald"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Primary Action"
+msgstr "Primär åtgärd"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Primary Action Label"
+msgstr "Etikett för primär åtgärd"
+
+#: webshop/templates/pages/order.html
+msgid "Print"
+msgstr "Skriv ut"
+
+#: webshop/webshop/web_template/product_card/product_card.json
+msgid "Product Card"
+msgstr "Artikel Kort"
+
+#: webshop/webshop/web_template/product_category_cards/product_category_cards.json
+msgid "Product Category Cards"
+msgstr "Artikel Kategori Kort"
+
+#: webshop/templates/generators/item/item_specifications.html
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Product Details"
+msgstr "Artikel Detaljer"
+
+#: webshop/templates/pages/product_search.html
+msgid "Product Search"
+msgstr "Artikel Sök"
+
+#: webshop/setup/install.py
+msgid "Products"
+msgstr "Artiklar"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Products per Page"
+msgstr "Artiklar per Sida"
+
+#: webshop/public/js/override/item.js
+msgid "Publish in Website"
+msgstr "Publicera på Webbplats"
+
+#: webshop/public/js/override/item.js
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/website_item/website_item_list.js
+msgid "Published"
+msgstr "Publicerad"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Published on"
+msgstr "Publicerad"
+
+#: webshop/public/js/override/item.js
+msgid "Publishing Item ..."
+msgstr "Publicerar Artikel ..."
+
+#: webshop/templates/includes/order/order_macros.html
+msgid "Qty"
+msgstr "Kvantitet"
+
+#: webshop/templates/pages/cart.html webshop/templates/pages/order.html
+msgid "Quantity"
+msgstr "Kvantitet"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Quotation Series"
+msgstr "Försäljning Offert Serie"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Ranking"
+msgstr "Rangordning"
+
+#: webshop/templates/pages/order.html
+msgid "Rate"
+msgstr "Pris"
+
+#: webshop/templates/includes/cart/cart_items.html
+msgid "Rate:"
+msgstr "Pris:"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Rating"
+msgstr "Betyg"
+
+#: webshop/public/js/product_ui/search.js
+msgid "Recent"
+msgstr "Senaste"
+
+#: webshop/templates/generators/item/item.html
+msgid "Recommended"
+msgstr "Rekommenderas"
+
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Recommended Items"
+msgstr "Rekommenderade Artiklar"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Recommended/Similar Items"
+msgstr "Rekommenderade/Liknande Artiklar"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Redirect on Action"
+msgstr "Omdirigera på Åtgärd"
+
+#: webshop/webshop/redisearch_utils.py
+msgid "Redisearch Error"
+msgstr "Redisearch Fel"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Redisearch Warning"
+msgstr "Redisearch Varning"
+
+#: webshop/templates/includes/cart/place_order.html
+msgid "Request for Quote"
+msgstr "Offert Begäran"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Review Submitted"
+msgstr "Recension Godkänd"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Review Title"
+msgstr "Recension Benämning"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+msgid "Reviews"
+msgstr "Recensioner"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Right"
+msgstr "Höger"
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Route"
+msgstr "Sökväg"
+
+#: webshop/webshop/crud_events/quotation/validate_shopping_cart_items.py
+msgid ""
+"Row #{0}: Item {1} must have a Website Item for Shopping Cart Quotations"
+msgstr "Rad #{0}: Artikel {1} måste ha Webbshopp Artikel för Kundkorg Oferter"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Save"
+msgstr "Spara"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Save Quotations as Draft"
+msgstr "Spara Försäljning Offerter som Utkast"
+
+#: webshop/templates/includes/order/order_taxes.html
+msgid "Savings"
+msgstr "Besparing"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Search and SEO"
+msgstr "Sök och SEO Optimering"
+
+#: webshop/public/js/product_ui/views.js
+msgid "Search for Products"
+msgstr "Sök Artiklar"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Search Index Fields"
+msgstr "Sök Indexerade Fält"
+
+#: webshop/templates/pages/product_search.html
+msgid "Search Results"
+msgstr "Sökresultat"
+
+#: webshop/templates/pages/product_search.html
+msgid "Search results for"
+msgstr "Sökresultat för"
+
+#: webshop/templates/includes/macros.html
+msgid "Search {0}"
+msgstr "Sök {0}"
+
+#: webshop/templates/pages/cart.html
+msgid "See past orders"
+msgstr "Tidigare Order"
+
+#: webshop/templates/pages/cart.html
+msgid "See past quotations"
+msgstr "Tidigare Försäljning Offert"
+
+#: webshop/templates/generators/item/item_configure.html
+#: webshop/templates/generators/item/item_configure.js
+msgid "Select Variant"
+msgstr "Välj Variant"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Select Variant for {0}"
+msgstr "Välj Variant for {0}"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Send"
+msgstr "Skicka"
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "Set Address"
+msgstr "Spara Adress"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Set Meta Tags"
+msgstr "Ange Meta Taggar"
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "Set Shipping Address or Billing Address"
+msgstr "Ange Leverans eller Faktura Adress"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid "Set Tax Rule for shopping cart"
+msgstr "Ange Moms Regeler för Kundkorg"
+
+#: webshop/templates/includes/cart/cart_address.html
+#: webshop/templates/includes/cart/cart_address_picker.html
+msgid "Shipping Address"
+msgstr "Leverans Adress"
+
+#: webshop/webshop/doctype/override_doctype/item_group.py
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+#: webshop/www/shop-by-category/index.html
+#: webshop/www/shop-by-category/index.py
+msgid "Shop by Category"
+msgstr "Handla Efter Kategori"
+
+#: webshop/templates/pages/cart.html
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Shopping Cart"
+msgstr "Kundkorg"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Short Description for List View"
+msgstr "Kort Beskrivning för Lista Vy"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Short Website Description"
+msgstr "Kort Webbshop Beskrivning"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Show a slideshow at the top of the page"
+msgstr "Visa Bildspel Överst på Sida"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Apply Coupon Code"
+msgstr "Visa Tillämpa Kupongkod"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Contact Us Button"
+msgstr "Visa Kontakta Oss Knapp"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Show Controls"
+msgstr "Visa Kontroller"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Show Indicators"
+msgstr "Visa Indikatorer"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Price"
+msgstr "Visa Pris"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Price in Quotation"
+msgstr "Visa Pris i Försäljning Offert"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Public Attachments"
+msgstr "Visa Publika Bilagor"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Stock Availability"
+msgstr "Visa Lager Tillgänglighet"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Show Stock availability based on this warehouse."
+msgstr "Visa Lager Tillgänglighet baserad på detta Lager."
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Show Stock Quantity"
+msgstr "Visa Lager Kvantitet"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slide 1"
+msgstr "Bild 1"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slide 2"
+msgstr "Bild 2"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slide 3"
+msgstr "Bild 3"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slide 4"
+msgstr "Bild 4"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slide 5"
+msgstr "Bild 5"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slide Theme"
+msgstr "Bildspel Tema"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+msgid "Slider Name"
+msgstr "Bildspel Namn"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Slideshow"
+msgstr "Bildspel"
+
+#: webshop/webshop/redisearch_utils.py
+msgid "Something went wrong. Check {0}"
+msgstr "Något gick fel. Kontrollera {0}"
+
+#: webshop/public/js/product_ui/views.js
+msgid "Something went wrong. Please refresh or contact us."
+msgstr "Något gick fel. Uppdatera sida eller kontakta oss."
+
+#: webshop/public/js/wishlist.js
+msgid "Sorry, something went wrong. Please refresh."
+msgstr "Något gick fel. Uppdatera sida."
+
+#: webshop/templates/includes/cart/cart_address.html
+msgid "State"
+msgstr "Län"
+
+#: webshop/webshop/doctype/website_item/website_item.js
+msgid "Stock"
+msgstr "Lager"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Stock Information"
+msgstr "Lager Information"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Stock UOM"
+msgstr "Lager Enhet"
+
+#: webshop/templates/generators/item/item_inquiry.js
+msgid "Subject"
+msgstr "Ämne"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Submit"
+msgstr "Godkänn"
+
+#: webshop/templates/pages/order.html
+msgid "Submitted"
+msgstr "Godkänd"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Submitting Review ..."
+msgstr "Godkänner Recension..."
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+#: webshop/webshop/web_template/product_category_cards/product_category_cards.json
+msgid "Subtitle"
+msgstr "Underbenämning"
+
+#: webshop/templates/pages/cart.html
+msgid "Subtotal"
+msgstr "Belopp"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Tabs"
+msgstr "Flikar"
+
+#: webshop/webshop/doctype/website_item/website_item_list.js
+msgid "Template"
+msgstr "Mall"
+
+#: webshop/templates/pages/cart.html
+msgid "Terms and Conditions"
+msgstr "Regler och Villkor"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Thank you for submitting your review"
+msgstr "Tack för din recension"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid ""
+"The field filters will also work as categories in the <b>Shop by Category</"
+"b> page."
+msgstr ""
+"Fält filter kommer också att fungera som Kategori på <b>Handla Efter "
+"Kategori</b> sida."
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Thumbnail"
+msgstr "Miniatyr"
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.json
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+#: webshop/webshop/web_template/product_category_cards/product_category_cards.json
+msgid "Title"
+msgstr "Namn"
+
+#: webshop/templates/includes/order/order_taxes.html
+msgid "Total Amount"
+msgstr "Totalt Belopp"
+
+#: webshop/webshop/crud_events/quotation/validate_shopping_cart_items.py
+msgid "Unpublished Item"
+msgstr "Opublicerad Artikel"
+
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "UOM"
+msgstr "Enhet"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+#: webshop/webshop/doctype/wishlist/wishlist.json
+msgid "User"
+msgstr "Användare"
+
+#: webshop/templates/pages/order.html
+msgid "Valid Till"
+msgstr "Giltig till"
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "Value must be between {0} and {1}"
+msgstr "Värde måste vara mellan {0} och {1}"
+
+#: webshop/webshop/doctype/website_item/website_item_list.js
+msgid "Variant"
+msgstr "Variant"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Variant Of"
+msgstr "Variant av"
+
+#: webshop/templates/includes/cart/cart_items.html
+msgid "Variant of"
+msgstr "Variant av"
+
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json
+#: webshop/webshop/doctype/website_item/website_item.js
+msgid "View"
+msgstr "Visa"
+
+#: webshop/templates/generators/item/item_reviews.html
+msgid "View all reviews"
+msgstr "Visa alla recensioner"
+
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "View in Cart"
+msgstr "Visa Kundkorg"
+
+#: webshop/templates/generators/item/item_add_to_cart.html
+msgid "View in Quote"
+msgstr "Visa i Offert"
+
+#: webshop/templates/pages/customer_reviews.html
+msgid "View More"
+msgstr "Visa mer"
+
+#: webshop/public/js/override/item.js
+msgid "View Website Item"
+msgstr "Visa Webbshop Artikel"
+
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Warehouse"
+msgstr "Lager"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Warning: Invalid attachment {0}"
+msgstr "Varning: Ogiltig Bilaga {0}"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Warning: Invalid SSL certificate on attachment {0}"
+msgstr "Varning: Ogiltig SSL Certifikat i bilaga {0}"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "WEB-ITM-.####"
+msgstr "WEB-ITM-.####"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+#: webshop/webshop/doctype/website_item/website_item.js
+msgid "Webshop Settings"
+msgstr "Webbshop Inställningar"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website Content"
+msgstr "Webbshop Innehåll"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website Description"
+msgstr "Webbshop Beskrivning"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website display name"
+msgstr "Webbshop Visning Namn"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website Image"
+msgstr "Webbshop Bild"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Website Image should be a public file or website URL"
+msgstr "Webbshop Bild ska vara publik fil eller URL"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Website Image {0} attached to Item {1} cannot be found"
+msgstr "Webbshop Bild {0} bifogad till Artikel {1} kan inte hittas"
+
+#: webshop/webshop/doctype/item_review/item_review.json
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+#: webshop/webshop/web_template/item_card_group/item_card_group.json
+msgid "Website Item"
+msgstr "Webbshop Artikel"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Website Item already exists against Item {0}"
+msgstr "Webbshop Artikel finns redan för Artikel {0}"
+
+#: webshop/webshop/doctype/website_item/website_item.py
+msgid "Website Item already exists against {0}"
+msgstr "Webbshop Artikel finns redan för Artikel {0}"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json
+msgid "Website Item Fields"
+msgstr "Webbshop Artikel Kategori"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website Item Groups"
+msgstr "Webbshop Artikel Grupper"
+
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+msgid "Website Item Image"
+msgstr "Webbshop Artikel Bild"
+
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+#: webshop/webshop/doctype/website_item/website_item.json
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Website Item Name"
+msgstr "Webbshop Artikel Namn"
+
+#: webshop/public/js/override/item.js
+msgid "Website Item not found"
+msgstr "Webbshop Artikel hittades inte"
+
+#: webshop/webshop/doctype/website_item_tabbed_section/website_item_tabbed_section.json
+msgid "Website Item Tabbed Section"
+msgstr "Webbshop Artikel Flik Sektion"
+
+#: webshop/webshop/doctype/recommended_items/recommended_items.json
+msgid "Website Item Thumbnail"
+msgstr "Webbshop Artikel Miniatyr Bild"
+
+#: webshop/public/js/override/item.js
+msgid "Website Item {0} has been created."
+msgstr "Webbshop Artikel {0} är skapad."
+
+#: webshop/webshop/doctype/website_offer/website_offer.json
+msgid "Website Offer"
+msgstr "WebbShop Erbjudande"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website Specifications"
+msgstr "Webbshop Specifikationer"
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid "Website Warehouse"
+msgstr "Webbshop Lager"
+
+#: webshop/templates/pages/wishlist.html
+#: webshop/webshop/doctype/wishlist/wishlist.json
+msgid "Wishlist"
+msgstr "Önskelista"
+
+#: webshop/public/js/wishlist.js
+msgid "Wishlist is empty !"
+msgstr "Önskelistan är Tom!"
+
+#: webshop/templates/pages/wishlist.html
+msgid "Wishlist is empty!"
+msgstr "Önskelista är Tom"
+
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json
+msgid "Wishlist Item"
+msgstr "Önskelista Artikel"
+
+#: webshop/public/js/customer_reviews.js
+#: webshop/templates/generators/item/item_reviews.html
+#: webshop/templates/pages/customer_reviews.html
+msgid "Write a Review"
+msgstr "Recension"
+
+#: webshop/webshop/doctype/item_review/item_review.py
+msgid "You are not a verified customer yet. Please contact us to proceed."
+msgstr "Du är inte verifierad kund än. Kontakta oss för att gå vidare."
+
+#: webshop/webshop/doctype/item_review/item_review.py
+msgid "You are not verified to write a review yet."
+msgstr "Du är inte verifierad för att skriva recension än."
+
+#: webshop/webshop/doctype/website_item/website_item.json
+msgid ""
+"You can use any valid Bootstrap 4 markup in this field. It will be shown on "
+"your Item Page."
+msgstr ""
+"Använd valfri Bootstrap 4 markup i detta fält.Kommer att visas på Artikel "
+"Sida."
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid "You need to enable Shopping Cart"
+msgstr "Du måste aktivera Kundkorg"
+
+#: webshop/templates/pages/cart.html
+msgid "Your cart is Empty"
+msgstr "Kundkorg är Tom"
+
+#: webshop/public/js/customer_reviews.js
+msgid "Your Review"
+msgstr "Din Recension"
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid "{0} are not valid options for Search Index Field."
+msgstr "{0} är inte giltiga alternativ för Sök Index Fält."
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py
+msgid "{0} is not a valid option for Search Index Field."
+msgstr "{0} är inte ett giltigt alternativ för Sök Index Fält."
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "{0} item found."
+msgstr "{0} Artikel hittades."
+
+#: webshop/templates/generators/item/item_configure.js
+msgid "{0} items found."
+msgstr "{0} Artiklar hittades."
+
+#: webshop/webshop/shopping_cart/cart.py
+msgid "{0} Not in Stock"
+msgstr "{0} är inte i Lager"
+
+#: webshop/templates/includes/macros.html
+msgid "{0} out of 5"
+msgstr "{0} av 5"
+
+#: webshop/templates/includes/macros.html
+msgid "{0} ratings"
+msgstr "{0} betyg"
+
+#: webshop/templates/includes/macros.html
+msgid "{0} star"
+msgstr "{0} stjärna(or)"
+
+#: webshop/webshop/product_data_engine/filters.py
+msgid "{0}% and below"
+msgstr "{0}% och lägre"

@@ -1,0 +1,1556 @@
+# Translations template for Webshop.
+# Copyright (C) 2026 Frappe Technologies Pvt. Ltd.
+# This file is distributed under the same license as the Webshop project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Webshop VERSION\n"
+"Report-Msgid-Bugs-To: contact@frappe.io\n"
+"POT-Creation-Date: 2026-11-28 13:44+0053\n"
+"PO-Revision-Date: 2026-11-28 13:44+0053\n"
+"Last-Translator: contact@frappe.io\n"
+"Language-Team: contact@frappe.io\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: webshop/webshop/crud_events/tax_rule/validate_use_for_cart.py:27
+msgid ""
+"\n"
+"            Enabling 'Use for Shopping Cart', as Shopping Cart is enabled\n"
+"            and there should be at least one Tax Rule for Shopping Cart\n"
+"            "
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_payment_summary.html:14
+msgid " Items)"
+msgstr ""
+
+#. Content of the 'Redisearch Warning' (HTML) field in DocType 'Webshop
+#. Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:319
+msgid "<p class=\"alert alert-warning\">Redisearch is not loaded. If you want to use the advanced product search feature, refer <a class=\"alert-link\" href=\"https://docs.frappe.io/erpnext/user/manual/en/installing_redisearch_to_enable_super_fast_e_commerce_search\" target=\"_blank\">here</a>.</p>"
+msgstr ""
+
+#: webshop/public/js/override/item.js:34 webshop/templates/pages/order.html:20
+msgid "Actions"
+msgstr ""
+
+#. Label of a Check field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:292
+msgid "Add Section with Tabs"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:11
+#: webshop/templates/includes/cart/cart_address.html:40
+msgid "Add a new address"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_items.html:53
+msgid "Add notes"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:185
+#: webshop/public/js/product_ui/list.js:189
+#: webshop/templates/generators/item/item_add_to_cart.html:112
+#: webshop/templates/generators/item/item_configure.js:210
+msgid "Add to Cart"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:185
+#: webshop/public/js/product_ui/list.js:189
+#: webshop/templates/generators/item/item_add_to_cart.html:112
+msgid "Add to Quote"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:280
+msgid "Add-ons"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:82
+msgid "Address Line 1"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:88
+msgid "Address Line 2"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:76
+msgid "Address Title"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:117
+msgid "Address Type"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:244
+msgid "Advanced Display Content"
+msgstr ""
+
+#. Description of the 'Payment Success Url' (Select) field in DocType 'Webshop
+#. Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:237
+msgid "After payment completion redirect user to selected page."
+msgstr ""
+
+#. Name of a role
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:408
+msgid "All"
+msgstr ""
+
+#: webshop/webshop/doctype/override_doctype/item_group.py:104
+#: webshop/www/all-products/index.html:4 webshop/www/all-products/index.html:6
+msgid "All Products"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:384
+msgid "Allow Non Website Items in Cart Quotation"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:174
+msgid "Allow items not in stock to be added to cart"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:87
+#: webshop/webshop/doctype/website_item/website_item.py:471
+msgid "Already Published"
+msgstr ""
+
+#: webshop/templates/pages/order.html:104
+msgid "Amount"
+msgstr ""
+
+#: webshop/templates/includes/order/order_taxes.html:70
+msgid "Applied Coupon Code"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:91
+msgid "Apply Coupon Code"
+msgstr ""
+
+#: webshop/templates/pages/order.html:173
+msgid "Attachments"
+msgstr ""
+
+#. Label of a Table field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:103
+msgid "Attributes"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:150
+#: webshop/public/js/product_ui/list.js:135
+#: webshop/templates/generators/item/item_add_to_cart.html:43
+msgid "Available on backorder"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:38
+msgid "Billing Address"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:31
+msgid "Billing Address is same as Shipping Address"
+msgstr ""
+
+#. Label of a Link field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:236
+msgid "Brand"
+msgstr ""
+
+#: webshop/webshop/crud_events/item/validate_duplicate_website_item.py:32
+#: webshop/webshop/doctype/override_doctype/item.py:41
+msgid "Cannot Merge"
+msgstr ""
+
+#: webshop/templates/includes/product_page.js:103
+#, python-brace-format
+msgid "Cannot find a matching Item. Please select some other value for {0}."
+msgstr ""
+
+#: webshop/public/js/shopping_cart.js:133
+#: webshop/templates/includes/cart/cart_dropdown.html:25
+msgid "Cart is Empty"
+msgstr ""
+
+#: webshop/public/js/product_ui/search.js:252
+msgid "Categories"
+msgstr ""
+
+#: webshop/templates/includes/cart/address_card.html:3
+msgid "Change"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_dropdown.html:6
+msgid "Checkout"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:226
+msgid "Checkout Settings"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:93
+msgid "City/Town"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:40
+msgid "Clear"
+msgstr ""
+
+#: webshop/templates/generators/item_group.html:45
+#: webshop/www/all-products/index.html:21
+msgid "Clear All"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:233
+msgid "Clear Values"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:241
+msgid "Clear values"
+msgstr ""
+
+#. Label of a Small Text field in DocType 'Item Review'
+#: webshop/webshop/doctype/item_review/item_review.json:64
+msgid "Comment"
+msgstr ""
+
+#. Label of a Link field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:186
+msgid "Company"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.html:5
+#: webshop/templates/generators/item/item_inquiry.js:3
+msgid "Contact Us"
+msgstr ""
+
+#. Label of a HTML Editor field in DocType 'Website Item Tabbed Section'
+#: webshop/webshop/doctype/website_item_tabbed_section/website_item_tabbed_section.json:22
+msgid "Content"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:329
+msgid "Continue Selection"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:62
+msgid "Continue Shopping"
+msgstr ""
+
+#. Label of a Button field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:164
+msgid "Copy From Item Group"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:104
+msgid "Country"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_payment_summary.html:63
+msgid "Coupons"
+msgstr ""
+
+#. Label of a Link field in DocType 'Item Review'
+#. Name of a role
+#: webshop/webshop/doctype/item_review/item_review.json:76
+#: webshop/webshop/doctype/item_review/item_review.json:126
+msgid "Customer"
+msgstr ""
+
+#: webshop/templates/generators/item/item_reviews.html:7
+#: webshop/templates/pages/customer_reviews.html:4
+#: webshop/templates/pages/customer_reviews.html:12
+msgid "Customer Reviews"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:610
+#, python-brace-format
+msgid "Debtors ({0})"
+msgstr ""
+
+#. Label of a Link field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:209
+msgid "Default Customer Group"
+msgstr ""
+
+#. Label of a Text Editor field in DocType 'Homepage Featured Product'
+#. Label of a Text Editor field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:55
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:67
+msgid "Description"
+msgstr ""
+
+#: webshop/public/js/product_ui/views.js:295
+msgid "Discounts"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:279
+msgid "Display Additional Information"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:249
+msgid "Display Images"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:159
+msgid "Display Information"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:121
+msgid "Display Settings"
+msgstr ""
+
+#: webshop/www/shop-by-category/index.py:96
+#, python-brace-format
+msgid "DocType {} not found"
+msgstr ""
+
+#: webshop/templates/includes/cart/address_card.html:14
+#: webshop/templates/includes/cart/address_picker_card.html:10
+msgid "Edit"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:18
+msgid "Email"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:90
+msgid "Enable Attribute Filters"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:232
+msgid "Enable Checkout"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:84
+msgid "Enable Field Filters (Categories)"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:356
+msgid "Enable Recommendations"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:369
+msgid "Enable Redisearch"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:292
+msgid "Enable Reviews and Ratings"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:111
+msgid "Enable Shopping Cart"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:145
+msgid "Enable Variant Selection"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:286
+msgid "Enable Wishlist"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:123
+#, python-brace-format
+msgid "Enter value betweeen {0} and {1}"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:170
+#: webshop/public/js/product_ui/list.js:172
+msgid "Explore"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_items.html:11
+msgid "FREE"
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:67
+#, python-brace-format
+msgid "Filter Fields Row #{0}: Fieldname {1} must be of type 'Link' or 'Table MultiSelect'"
+msgstr ""
+
+#: webshop/templates/generators/item_group.html:44
+#: webshop/www/all-products/index.html:20
+msgid "Filters"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:71
+msgid "Filters and Categories"
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.js:24
+msgid "Follow these steps to create a landing page for your store"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:7
+msgid "Full Name"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:194
+#: webshop/public/js/product_ui/list.js:203
+msgid "Go to Cart"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:194
+#: webshop/public/js/product_ui/list.js:203
+msgid "Go to Quote"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_payment_summary.html:49
+#: webshop/templates/includes/order/order_taxes.html:105
+msgid "Grand Total"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:336
+msgid "Guest Display Settings"
+msgstr ""
+
+#. Label of a Check field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:206
+msgid "Has Variants"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:326
+msgid "Hide Price for Guest"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:77
+msgid "Hide Variants"
+msgstr ""
+
+#: webshop/webshop/doctype/override_doctype/item_group.py:114
+#: webshop/www/all-products/index.py:12
+msgid "Home"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:88
+msgid "Homepage Featured Product"
+msgstr ""
+
+#. Label of a Attach Image field in DocType 'Homepage Featured Product'
+#. Label of a Attach field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:66
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:80
+msgid "Image"
+msgstr ""
+
+#. Description of the 'Image Description' (Data) field in DocType 'Website
+#. Item'
+#: webshop/webshop/doctype/website_item/website_item.json:121
+msgid "Image Alternative Text"
+msgstr ""
+
+#. Label of a Data field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:124
+msgid "Image Description"
+msgstr ""
+
+#. Label of a Image field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:88
+msgid "Image View"
+msgstr ""
+
+#: webshop/public/js/product_ui/list.js:147
+#: webshop/templates/generators/item/item_add_to_cart.html:51
+#: webshop/templates/includes/product_page.js:36
+msgid "In stock"
+msgstr ""
+
+#. Description of the 'On Backorder' (Check) field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:339
+msgid "Indicate that Item is available on backorder and not usually pre-stocked"
+msgstr ""
+
+#. Option for the 'Payment Success Url' (Select) field in DocType 'Webshop
+#. Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:242
+msgid "Invoices"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:312
+msgid "Is Redisearch Loaded"
+msgstr ""
+
+#. Label of a Link field in DocType 'Homepage Featured Product'
+#. Label of a Link field in DocType 'Item Review'
+#: webshop/templates/includes/cart/cart_dropdown.html:11
+#: webshop/templates/pages/cart.html:27 webshop/templates/pages/order.html:95
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:25
+#: webshop/webshop/doctype/item_review/item_review.json:46
+msgid "Item"
+msgstr ""
+
+#. Label of a Data field in DocType 'Recommended Items'
+#. Label of a Link field in DocType 'Website Item'
+#. Label of a Link field in DocType 'Wishlist Item'
+#: webshop/public/js/product_ui/list.js:103
+#: webshop/templates/generators/item/item_details.html:35
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:72
+#: webshop/webshop/doctype/website_item/website_item.json:73
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:31
+msgid "Item Code"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:52
+msgid "Item Code is required"
+msgstr ""
+
+#. Label of a Text Editor field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:263
+msgid "Item Description"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:59
+msgid "Item Details"
+msgstr ""
+
+#. Label of a Link field in DocType 'Website Item'
+#. Label of a Link field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/website_item/website_item.json:188
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:114
+msgid "Item Group"
+msgstr ""
+
+#. Description of the 'Website Image' (Attach Image) field in DocType 'Website
+#. Item'
+#: webshop/webshop/doctype/website_item/website_item.json:112
+msgid "Item Image (if not slideshow)"
+msgstr ""
+
+#. Label of a Data field in DocType 'Homepage Featured Product'
+#. Label of a Data field in DocType 'Website Item'
+#. Label of a Data field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:38
+#: webshop/webshop/doctype/website_item/website_item.json:82
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:52
+msgid "Item Name"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/webshop/doctype/item_review/item_review.json:92
+msgid "Item Review"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:305
+msgid "Item Search Settings"
+msgstr ""
+
+#. Label of a Table field in DocType 'Wishlist'
+#: webshop/templates/pages/cart.html:22
+#: webshop/webshop/doctype/wishlist/wishlist.json:30
+msgid "Items"
+msgstr ""
+
+#. Description of the 'Ranking' (Int) field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:99
+msgid "Items with higher ranking will be shown higher"
+msgstr ""
+
+#. Label of a Data field in DocType 'Website Item Tabbed Section'
+#: webshop/webshop/doctype/website_item_tabbed_section/website_item_tabbed_section.json:16
+msgid "Label"
+msgstr ""
+
+#. Description of the 'Redirect on Action' (Data) field in DocType 'Webshop
+#. Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:339
+msgid "Link to redirect Guest on actions that need login such as add to cart, wishlist, etc. <b>E.g.: /login</b>"
+msgstr ""
+
+#. Description of the 'Website Item Groups' (Table) field in DocType 'Website
+#. Item'
+#: webshop/webshop/doctype/website_item/website_item.json:145
+msgid "List this Item in multiple groups on the website."
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:179
+msgid "Loading..."
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:376
+msgid "Login Required to View Products"
+msgstr ""
+
+#: webshop/templates/pages/order.html:27
+msgid "Make Purchase Invoice"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:52
+#: webshop/webshop/shopping_cart/cart.py:604
+msgid "Mandatory"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:38
+msgid "Message"
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:134
+msgid "Missing"
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:120
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:124
+msgid "Missing Currency"
+msgstr ""
+
+#: webshop/templates/generators/item/item_add_to_cart.html:86
+msgid "More"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Recommended Items'
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:41
+msgid "More Information"
+msgstr ""
+
+#: webshop/templates/includes/macros.html:57
+msgid "More details"
+msgstr ""
+
+#: webshop/templates/pages/product_search.html:28
+msgid "More..."
+msgstr ""
+
+#: webshop/templates/includes/macros.html:203
+msgid "Move to Cart"
+msgstr ""
+
+#. Option for the 'Payment Success Url' (Select) field in DocType 'Webshop
+#. Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:242
+msgid "My Account"
+msgstr ""
+
+#. Label of a Select field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:271
+msgid "Naming Series"
+msgstr ""
+
+#: webshop/templates/includes/order/order_taxes.html:5
+msgid "Net Total"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_payment_summary.html:14
+msgid "Net Total ("
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:73
+msgid "New Address"
+msgstr ""
+
+#: webshop/public/js/product_ui/views.js:174
+#: webshop/webshop/web_template/hero_slider/hero_slider.html:73
+msgid "Next"
+msgstr ""
+
+#: webshop/templates/generators/item/item_reviews.html:38
+#: webshop/templates/pages/customer_reviews.html:44
+#: webshop/templates/pages/customer_reviews.html:52
+msgid "No Reviews"
+msgstr ""
+
+#: webshop/public/js/product_ui/views.js:507
+#: webshop/www/all-products/not_found.html:1
+msgid "No products found"
+msgstr ""
+
+#: webshop/public/js/product_ui/search.js:189
+msgid "No searches yet."
+msgstr ""
+
+#: webshop/templates/includes/macros.html:329
+#: webshop/templates/includes/macros.html:366
+msgid "No values"
+msgstr ""
+
+#: webshop/templates/pages/order.py:39
+msgid "Not Permitted"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item_list.js:24
+msgid "Not Published"
+msgstr ""
+
+#: webshop/templates/includes/product_page.js:33
+msgid "Not in stock"
+msgstr ""
+
+#: webshop/public/js/wishlist.js:167
+msgid "Note"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:137
+#: webshop/public/js/product_ui/list.js:118
+#: webshop/templates/includes/macros.html:189
+msgid "OFF"
+msgstr ""
+
+#. Label of a Text Editor field in DocType 'Website Offer'
+#: webshop/webshop/doctype/website_offer/website_offer.json:28
+msgid "Offer Details"
+msgstr ""
+
+#. Label of a Data field in DocType 'Website Offer'
+#: webshop/webshop/doctype/website_offer/website_offer.json:23
+msgid "Offer Subtitle"
+msgstr ""
+
+#. Label of a Data field in DocType 'Website Offer'
+#: webshop/webshop/doctype/website_offer/website_offer.json:17
+msgid "Offer Title"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:298
+msgid "Offers"
+msgstr ""
+
+#. Label of a Table field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:303
+msgid "Offers to Display"
+msgstr ""
+
+#. Label of a Check field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:342
+msgid "On Backorder"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:151
+#, python-brace-format
+msgid "Only {0} in Stock for item {1}"
+msgstr ""
+
+#. Option for the 'Payment Success Url' (Select) field in DocType 'Webshop
+#. Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:242
+msgid "Orders"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:13
+msgid "Organization Name"
+msgstr ""
+
+#: webshop/public/js/product_ui/grid.js:156
+#: webshop/public/js/product_ui/list.js:141
+#: webshop/templates/generators/item/item_add_to_cart.html:47
+#: webshop/templates/includes/macros.html:207
+msgid "Out of stock"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:50
+msgid "Past Orders"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:54
+msgid "Past Quotes"
+msgstr ""
+
+#: webshop/templates/pages/order.html:43
+msgid "Pay"
+msgstr ""
+
+#: webshop/templates/pages/order.js:62
+msgid "Pay Remaining"
+msgstr ""
+
+#. Label of a Link field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:259
+msgid "Payment Gateway Account"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:604
+msgid "Payment Gateway Account not set"
+msgstr ""
+
+#. Label of a Select field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:240
+msgid "Payment Success Url"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_payment_summary.html:4
+msgid "Payment Summary"
+msgstr ""
+
+#: webshop/templates/pages/order.html:68
+msgid "Pending"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:25
+msgid "Phone Number"
+msgstr ""
+
+#: webshop/templates/includes/cart/place_order.html:5
+msgid "Place Order"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:761
+msgid "Please enter a coupon code"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:765
+msgid "Please enter a valid coupon code"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:127
+msgid "Postal Code"
+msgstr ""
+
+#: webshop/public/js/product_ui/views.js:168
+msgid "Prev"
+msgstr ""
+
+#: webshop/webshop/web_template/hero_slider/hero_slider.html:65
+msgid "Previous"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_dropdown.html:14
+msgid "Price"
+msgstr ""
+
+#. Label of a Link field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:196
+msgid "Price List"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.js:12
+msgid "Prices"
+msgstr ""
+
+#. Description of the 'Price List' (Link) field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:193
+msgid "Prices will not be shown if Price List is not set"
+msgstr ""
+
+#: webshop/templates/pages/order.html:33
+msgid "Print"
+msgstr ""
+
+#: webshop/templates/generators/item/item_specifications.html:7
+#: webshop/webshop/doctype/website_item/website_item.py:337
+msgid "Product Details"
+msgstr ""
+
+#: webshop/templates/pages/product_search.html:3
+#: webshop/templates/pages/product_search.html:5
+msgid "Product Search"
+msgstr ""
+
+#: webshop/setup/install.py:212
+msgid "Products"
+msgstr ""
+
+#. Label of a Int field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:65
+msgid "Products per Page"
+msgstr ""
+
+#: webshop/public/js/override/item.js:6
+msgid "Publish in Website"
+msgstr ""
+
+#. Label of a Check field in DocType 'Website Item'
+#: webshop/public/js/override/item.js:28
+#: webshop/webshop/doctype/website_item/website_item.json:197
+#: webshop/webshop/doctype/website_item/website_item_list.js:22
+msgid "Published"
+msgstr ""
+
+#. Label of a Data field in DocType 'Item Review'
+#: webshop/webshop/doctype/item_review/item_review.json:83
+msgid "Published on"
+msgstr ""
+
+#: webshop/public/js/override/item.js:14
+msgid "Publishing Item ..."
+msgstr ""
+
+#: webshop/templates/includes/order/order_macros.html:22
+msgid "Qty "
+msgstr ""
+
+#: webshop/templates/pages/cart.html:28 webshop/templates/pages/order.html:98
+msgid "Quantity"
+msgstr ""
+
+#. Label of a Select field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:217
+msgid "Quotation Series"
+msgstr ""
+
+#. Label of a Int field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:102
+msgid "Ranking"
+msgstr ""
+
+#: webshop/templates/pages/order.html:101
+msgid "Rate"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_items.html:16
+msgid "Rate:"
+msgstr ""
+
+#. Label of a Rating field in DocType 'Item Review'
+#: webshop/webshop/doctype/item_review/item_review.json:59
+msgid "Rating"
+msgstr ""
+
+#: webshop/public/js/product_ui/search.js:130
+msgid "Recent"
+msgstr ""
+
+#: webshop/templates/generators/item/item.html:62
+msgid "Recommended"
+msgstr ""
+
+#. Name of a DocType
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:81
+#: webshop/webshop/doctype/website_item/website_item.json:320
+msgid "Recommended Items"
+msgstr ""
+
+#. Label of a Table field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:325
+msgid "Recommended/Similar Items"
+msgstr ""
+
+#. Label of a Data field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:342
+msgid "Redirect on Action"
+msgstr ""
+
+#: webshop/webshop/redisearch_utils.py:256
+msgid "Redisearch Error"
+msgstr ""
+
+#. Label of a HTML field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:318
+msgid "Redisearch Warning"
+msgstr ""
+
+#: webshop/templates/includes/cart/place_order.html:9
+msgid "Request for Quote"
+msgstr ""
+
+#: webshop/public/js/customer_reviews.js:49
+msgid "Review Submitted"
+msgstr ""
+
+#. Label of a Data field in DocType 'Item Review'
+#: webshop/webshop/doctype/item_review/item_review.json:70
+msgid "Review Title"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Item Review'
+#: webshop/webshop/doctype/item_review/item_review.json:53
+msgid "Reviews"
+msgstr ""
+
+#. Label of a Small Text field in DocType 'Homepage Featured Product'
+#. Label of a Small Text field in DocType 'Recommended Items'
+#. Label of a Small Text field in DocType 'Website Item'
+#. Label of a Small Text field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:78
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:47
+#: webshop/webshop/doctype/website_item/website_item.json:95
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:123
+msgid "Route"
+msgstr ""
+
+#: webshop/webshop/crud_events/quotation/validate_shopping_cart_items.py:20
+#, python-brace-format
+msgid "Row #{0}: Item {1} must have a Website Item for Shopping Cart Quotations"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:138
+msgid "Save"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:253
+msgid "Save Quotations as Draft"
+msgstr ""
+
+#: webshop/templates/includes/order/order_taxes.html:34
+#: webshop/templates/includes/order/order_taxes.html:85
+msgid "Savings"
+msgstr ""
+
+#. Label of a Small Text field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:297
+msgid "Search Index Fields"
+msgstr ""
+
+#: webshop/templates/pages/product_search.html:21
+msgid "Search Results"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:89
+msgid "Search and SEO"
+msgstr ""
+
+#: webshop/public/js/product_ui/views.js:190
+msgid "Search for Products"
+msgstr ""
+
+#: webshop/templates/pages/product_search.html:13
+msgid "Search results for"
+msgstr ""
+
+#: webshop/templates/includes/macros.html:308
+#: webshop/templates/includes/macros.html:344
+#, python-brace-format
+msgid "Search {0}"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:121
+msgid "See past orders"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:125
+msgid "See past quotations"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.html:10
+#: webshop/templates/generators/item/item_configure.js:331
+msgid "Select Variant"
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:31
+#, python-brace-format
+msgid "Select Variant for {0}"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:44
+msgid "Send"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:199
+msgid "Set Address"
+msgstr ""
+
+#. Label of a Button field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:154
+msgid "Set Meta Tags"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:133
+msgid "Set Shipping Address or Billing Address"
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:138
+msgid "Set Tax Rule for shopping cart"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:9
+#: webshop/templates/includes/cart/cart_address_picker.html:2
+msgid "Shipping Address"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/override_doctype/item_group.py:102
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:268
+#: webshop/www/shop-by-category/index.html:2
+#: webshop/www/shop-by-category/index.py:40
+msgid "Shop by Category"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Webshop Settings'
+#: webshop/templates/pages/cart.html:3 webshop/templates/pages/cart.html:5
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:179
+msgid "Shopping Cart"
+msgstr ""
+
+#. Description of the 'Short Website Description' (Small Text) field in DocType
+#. 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:311
+msgid "Short Description for List View"
+msgstr ""
+
+#. Label of a Small Text field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:314
+msgid "Short Website Description"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:168
+msgid "Show Apply Coupon Code"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:155
+msgid "Show Contact Us Button"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:133
+msgid "Show Price"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:363
+msgid "Show Price in Quotation"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:127
+msgid "Show Public Attachments"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:139
+msgid "Show Stock Availability"
+msgstr ""
+
+#. Label of a Check field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:162
+msgid "Show Stock Quantity"
+msgstr ""
+
+#. Description of the 'Website Warehouse' (Link) field in DocType 'Website
+#. Item'
+#: webshop/webshop/doctype/website_item/website_item.json:137
+msgid "Show Stock availability based on this warehouse."
+msgstr ""
+
+#. Description of the 'Slideshow' (Link) field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:105
+msgid "Show a slideshow at the top of the page"
+msgstr ""
+
+#. Label of a Link field in DocType 'Webshop Settings'
+#. Label of a Link field in DocType 'Website Item'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:273
+#: webshop/webshop/doctype/website_item/website_item.json:108
+msgid "Slideshow"
+msgstr ""
+
+#: webshop/templates/pages/cart.js:173 webshop/templates/pages/cart.js:200
+msgid "Something went wrong!"
+msgstr ""
+
+#: webshop/webshop/redisearch_utils.py:256
+#, python-brace-format
+msgid "Something went wrong. Check {0}"
+msgstr ""
+
+#: webshop/public/js/product_ui/views.js:499
+msgid "Something went wrong. Please refresh or contact us."
+msgstr ""
+
+#: webshop/public/js/wishlist.js:165
+msgid "Sorry, something went wrong. Please refresh."
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_address.html:99
+msgid "State"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.js:20
+msgid "Stock"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:331
+msgid "Stock Information"
+msgstr ""
+
+#. Name of a role
+#: webshop/webshop/doctype/website_item/website_item.json:401
+msgid "Stock Manager"
+msgstr ""
+
+#. Label of a Link field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:227
+msgid "Stock UOM"
+msgstr ""
+
+#. Name of a role
+#: webshop/webshop/doctype/website_item/website_item.json:389
+msgid "Stock User"
+msgstr ""
+
+#: webshop/templates/generators/item/item_inquiry.js:32
+msgid "Subject"
+msgstr ""
+
+#: webshop/public/js/customer_reviews.js:58
+msgid "Submit"
+msgstr ""
+
+#: webshop/templates/pages/order.html:70
+msgid "Submitted"
+msgstr ""
+
+#: webshop/public/js/customer_reviews.js:44
+msgid "Submitting Review ..."
+msgstr ""
+
+#: webshop/templates/pages/cart.html:30
+msgid "Subtotal"
+msgstr ""
+
+#. Name of a role
+#: webshop/webshop/doctype/item_review/item_review.json:103
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:402
+#: webshop/webshop/doctype/website_item/website_item.json:365
+#: webshop/webshop/doctype/wishlist/wishlist.json:49
+msgid "System Manager"
+msgstr ""
+
+#. Label of a Table field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:285
+msgid "Tabs"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item_list.js:14
+#: webshop/webshop/doctype/website_item/website_item_list.js:16
+msgid "Template"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:74
+msgid "Terms and Conditions"
+msgstr ""
+
+#: webshop/public/js/customer_reviews.js:48
+msgid "Thank you for submitting your review"
+msgstr ""
+
+#. Description of the 'Enable Field Filters (Categories)' (Check) field in
+#. DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:81
+msgid "The field filters will also work as categories in the <b>Shop by Category</b> page."
+msgstr ""
+
+#. Label of a Attach Image field in DocType 'Homepage Featured Product'
+#. Label of a Data field in DocType 'Website Item'
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:72
+#: webshop/webshop/doctype/website_item/website_item.json:129
+msgid "Thumbnail"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_items_total.html:5
+msgid "Total"
+msgstr ""
+
+#: webshop/templates/includes/order/order_taxes.html:54
+msgid "Total Amount"
+msgstr ""
+
+#: webshop/templates/generators/item/item_add_to_cart.html:36
+msgid "UOM"
+msgstr ""
+
+#: webshop/webshop/crud_events/quotation/validate_shopping_cart_items.py:23
+msgid "Unpublished Item"
+msgstr ""
+
+#. Label of a Link field in DocType 'Item Review'
+#. Label of a Link field in DocType 'Wishlist'
+#: webshop/webshop/doctype/item_review/item_review.json:33
+#: webshop/webshop/doctype/wishlist/wishlist.json:18
+msgid "User"
+msgstr ""
+
+#: webshop/templates/pages/order.html:59
+msgid "Valid Till"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item_list.js:18
+#: webshop/webshop/doctype/website_item/website_item_list.js:20
+msgid "Variant"
+msgstr ""
+
+#. Label of a Link field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:217
+msgid "Variant Of"
+msgstr ""
+
+#: webshop/templates/includes/cart/cart_items.html:45
+msgid "Variant of"
+msgstr ""
+
+#. Label of a Button field in DocType 'Homepage Featured Product'
+#: webshop/webshop/doctype/homepage_featured_product/homepage_featured_product.json:44
+#: webshop/webshop/doctype/website_item/website_item.js:16
+#: webshop/webshop/doctype/website_item/website_item.js:27
+#: webshop/webshop/doctype/website_item/website_item.js:35
+msgid "View"
+msgstr ""
+
+#: webshop/templates/pages/customer_reviews.html:38
+msgid "View More"
+msgstr ""
+
+#: webshop/public/js/override/item.js:37
+msgid "View Website Item"
+msgstr ""
+
+#: webshop/templates/generators/item/item_reviews.html:32
+msgid "View all reviews"
+msgstr ""
+
+#: webshop/templates/generators/item/item_add_to_cart.html:101
+msgid "View in Cart"
+msgstr ""
+
+#: webshop/templates/generators/item/item_add_to_cart.html:101
+msgid "View in Quote"
+msgstr ""
+
+#. Label of a Section Break field in DocType 'Wishlist Item'
+#. Label of a Link field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:95
+msgid "Warehouse"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:182
+#, python-brace-format
+msgid "Warning: Invalid SSL certificate on attachment {0}"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:177
+#, python-brace-format
+msgid "Warning: Invalid attachment {0}"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:393
+#: webshop/webshop/doctype/website_item/website_item.js:31
+msgid "Webshop Settings"
+msgstr ""
+
+#. Label of a HTML Editor field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:181
+msgid "Website Content"
+msgstr ""
+
+#. Label of a Text Editor field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:175
+msgid "Website Description"
+msgstr ""
+
+#. Label of a Attach Image field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:117
+msgid "Website Image"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:144
+msgid "Website Image should be a public file or website URL"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:136
+#, python-brace-format
+msgid "Website Image {0} attached to Item {1} cannot be found"
+msgstr ""
+
+#. Label of a Link field in DocType 'Item Review'
+#. Label of a Link field in DocType 'Recommended Items'
+#. Name of a DocType
+#. Label of a Link field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/item_review/item_review.json:24
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:23
+#: webshop/webshop/doctype/website_item/website_item.json:353
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:39
+msgid "Website Item"
+msgstr ""
+
+#. Label of a Table field in DocType 'Webshop Settings'
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.json:96
+msgid "Website Item Fields"
+msgstr ""
+
+#. Label of a Table field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:148
+msgid "Website Item Groups"
+msgstr ""
+
+#. Label of a Attach field in DocType 'Recommended Items'
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:54
+msgid "Website Item Image"
+msgstr ""
+
+#. Label of a Data field in DocType 'Recommended Items'
+#. Label of a Data field in DocType 'Website Item'
+#. Label of a Data field in DocType 'Wishlist Item'
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:31
+#: webshop/webshop/doctype/website_item/website_item.json:63
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:131
+msgid "Website Item Name"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/webshop/doctype/website_item_tabbed_section/website_item_tabbed_section.json:31
+msgid "Website Item Tabbed Section"
+msgstr ""
+
+#. Label of a Data field in DocType 'Recommended Items'
+#: webshop/webshop/doctype/recommended_items/recommended_items.json:65
+msgid "Website Item Thumbnail"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:86
+#, python-brace-format
+msgid "Website Item already exists against Item {0}"
+msgstr ""
+
+#: webshop/webshop/doctype/website_item/website_item.py:470
+#, python-brace-format
+msgid "Website Item already exists against {0}"
+msgstr ""
+
+#: webshop/public/js/override/item.js:43
+msgid "Website Item not found"
+msgstr ""
+
+#: webshop/public/js/override/item.js:21
+#, python-brace-format
+msgid "Website Item {0} has been created."
+msgstr ""
+
+#. Name of a role
+#: webshop/webshop/doctype/item_review/item_review.json:115
+#: webshop/webshop/doctype/website_item/website_item.json:377
+#: webshop/webshop/doctype/wishlist/wishlist.json:58
+msgid "Website Manager"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/webshop/doctype/website_offer/website_offer.json:37
+msgid "Website Offer"
+msgstr ""
+
+#. Label of a Table field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:169
+msgid "Website Specifications"
+msgstr ""
+
+#. Label of a Link field in DocType 'Website Item'
+#: webshop/webshop/doctype/website_item/website_item.json:141
+msgid "Website Warehouse"
+msgstr ""
+
+#. Description of the 'Website Item Name' (Data) field in DocType 'Website
+#. Item'
+#: webshop/webshop/doctype/website_item/website_item.json:57
+msgid "Website display name"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/templates/pages/wishlist.html:3
+#: webshop/templates/pages/wishlist.html:5
+#: webshop/webshop/doctype/wishlist/wishlist.json:40
+msgid "Wishlist"
+msgstr ""
+
+#. Name of a DocType
+#: webshop/webshop/doctype/wishlist_item/wishlist_item.json:141
+msgid "Wishlist Item"
+msgstr ""
+
+#: webshop/public/js/wishlist.js:189
+msgid "Wishlist is empty !"
+msgstr ""
+
+#: webshop/templates/pages/wishlist.html:24
+msgid "Wishlist is empty!"
+msgstr ""
+
+#: webshop/public/js/customer_reviews.js:21
+#: webshop/templates/generators/item/item_reviews.html:15
+#: webshop/templates/pages/customer_reviews.html:20
+msgid "Write a Review"
+msgstr ""
+
+#: webshop/webshop/doctype/item_review/item_review.py:151
+msgid "You are not a verified customer yet. Please contact us to proceed."
+msgstr ""
+
+#: webshop/webshop/doctype/item_review/item_review.py:110
+msgid "You are not verified to write a review yet."
+msgstr ""
+
+#. Description of the 'Website Content' (HTML Editor) field in DocType 'Website
+#. Item'
+#: webshop/webshop/doctype/website_item/website_item.json:178
+msgid "You can use any valid Bootstrap 4 markup in this field. It will be shown on your Item Page."
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:180
+msgid "You need to enable Shopping Cart"
+msgstr ""
+
+#: webshop/templates/pages/cart.html:118
+msgid "Your cart is Empty"
+msgstr ""
+
+#: webshop/webshop/shopping_cart/cart.py:149
+#, python-brace-format
+msgid "{0} Not in Stock"
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:99
+#, python-brace-format
+msgid "{0} are not valid options for Search Index Field."
+msgstr ""
+
+#: webshop/webshop/doctype/webshop_settings/webshop_settings.py:103
+#, python-brace-format
+msgid "{0} is not a valid option for Search Index Field."
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:217
+#, python-brace-format
+msgid "{0} item found."
+msgstr ""
+
+#: webshop/templates/generators/item/item_configure.js:218
+#, python-brace-format
+msgid "{0} items found."
+msgstr ""
+
+#: webshop/templates/includes/macros.html:241
+#: webshop/templates/includes/macros.html:245
+#, python-brace-format
+msgid "{0} out of 5"
+msgstr ""
+
+#: webshop/templates/includes/macros.html:236
+#, python-brace-format
+msgid "{0} ratings"
+msgstr ""
+
+#: webshop/templates/includes/macros.html:252
+#, python-brace-format
+msgid "{0} star"
+msgstr ""
+
