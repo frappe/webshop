@@ -2,6 +2,7 @@ import click
 import frappe
 from frappe import _
 from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
+from frappe.website.doctype.website_settings.website_settings import add_signup_role, remove_signup_role
 
 from webshop.webshop.utils.setup import has_ecommerce_fields
 
@@ -13,7 +14,12 @@ def after_install():
 	remove_ecommerce_settings_doctype()
 	add_custom_fields()
 	navbar_add_products_link()
+	add_signup_role("Customer")
 	say_thanks()
+
+
+def before_uninstall():
+	remove_signup_role("Customer")
 
 
 def copy_from_ecommerce_settings():
