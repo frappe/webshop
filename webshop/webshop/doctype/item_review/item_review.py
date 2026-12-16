@@ -7,12 +7,7 @@ import frappe
 from frappe import _
 from frappe.contacts.doctype.contact.contact import get_contact_name
 from frappe.model.document import Document
-<<<<<<< HEAD
-from frappe.utils import cint, flt
-=======
-from frappe.query_builder import DocType, functions
 from frappe.utils import cint, flt, get_email_address
->>>>>>> 54be813 (fix: look up the user's contact and cart by email, not user ID (#420))
 
 from webshop.webshop.doctype.webshop_settings.webshop_settings import (
 	get_shopping_cart_settings,

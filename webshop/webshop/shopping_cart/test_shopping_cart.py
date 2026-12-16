@@ -6,7 +6,7 @@ import unittest
 
 import frappe
 from erpnext.accounts.doctype.tax_rule.tax_rule import ConflictingTaxRule
-from frappe.tests import change_settings
+from frappe.tests.utils import change_settings
 from frappe.utils import add_months, cint, get_email_address, nowdate
 
 from webshop.webshop.doctype.website_item.website_item import make_website_item
