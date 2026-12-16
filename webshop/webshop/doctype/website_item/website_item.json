@@ -340,6 +340,20 @@
    "fieldname": "on_backorder",
    "fieldtype": "Check",
    "label": "On Backorder"
+  },
+  {
+   "default": "0",
+   "description": "Mark this product as sold out: hide the buy buttons on the item page and card, and refuse it in the cart.",
+   "fieldname": "sold_out",
+   "fieldtype": "Check",
+   "label": "Sold Out"
+  },
+  {
+   "depends_on": "eval:doc.sold_out",
+   "description": "Optional message shown under the Sold Out label (e.g. restock date).",
+   "fieldname": "sold_out_message",
+   "fieldtype": "Small Text",
+   "label": "Sold Out Message"
   }
  ],
  "has_web_view": 1,
@@ -347,7 +361,7 @@
  "index_web_pages_for_search": 1,
  "links": [],
  "make_attachments_public": 1,
- "modified": "2024-11-05 13:41:45.347700",
+ "modified": "2026-12-09 00:00:00.000000",
  "modified_by": "Administrator",
  "module": "Webshop",
  "name": "Website Item",

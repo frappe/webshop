@@ -262,6 +262,21 @@ class TestShoppingCart(unittest.TestCase):
 		quotation.delete()
 
 	# helper functions
+	def test_add_to_cart_refused_when_sold_out(self):
+		frappe.set_user("Administrator")
+		self.clear_existing_quotations()
+		web_item = frappe.get_doc("Website Item", {"item_code": "_Test Item"})
+		web_item.sold_out = 1
+		web_item.save(ignore_permissions=True)
+		frappe.clear_cache()
+
+		self.assertRaises(frappe.ValidationError, update_cart, "_Test Item", 1)
+
+		web_item.reload()
+		web_item.sold_out = 0
+		web_item.save(ignore_permissions=True)
+		frappe.clear_cache()
+
 	def enable_shopping_cart(self):
 		settings = frappe.get_doc("Webshop Settings")
 

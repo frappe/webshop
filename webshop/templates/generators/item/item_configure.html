@@ -2,7 +2,14 @@
 {% set cart_settings = shopping_cart.cart_settings %}
 
 <div class="mt-5 mb-6">
-	{% if cart_settings.enable_variants | int %}
+	{% if doc.get("sold_out") %}
+	<div class="sold-out-info">
+		<span class="no-stock out-of-stock">{{ _('Sold out') }}</span>
+		{% if doc.get("sold_out_message") %}
+			<p class="text-muted mt-1 mb-0">{{ _(doc.get("sold_out_message")) }}</p>
+		{% endif %}
+	</div>
+	{% elif cart_settings.enable_variants | int %}
 	<button class="btn btn-primary-light btn-configure font-md mr-2"
 		data-item-code="{{ doc.item_code }}"
 		data-item-name="{{ doc.web_item_name }}"

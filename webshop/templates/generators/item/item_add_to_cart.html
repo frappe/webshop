@@ -2,6 +2,7 @@
 
 {% set cart_settings = shopping_cart.cart_settings %}
 {% set product_info = shopping_cart.product_info %}
+{% set sold_out = doc.get("sold_out") %}
 
 <div class="item-cart row mt-2" data-variant-item-code="{{ item_code }}">
 	<div class="col-md-12">
@@ -36,7 +37,14 @@
 			{{ _("UOM") }} : {{ product_info.uom }}
 		{% endif %}
 
-		{% if cart_settings.show_stock_availability %}
+		{% if sold_out %}
+		<div class="mt-2 sold-out-info">
+			<span class="no-stock out-of-stock">{{ _('Sold out') }}</span>
+			{% if doc.get("sold_out_message") %}
+				<p class="text-muted mt-1 mb-0">{{ _(doc.get("sold_out_message")) }}</p>
+			{% endif %}
+		</div>
+		{% elif cart_settings.show_stock_availability %}
 		<div class="mt-2">
 			{% if product_info.get("on_backorder") %}
 				<span class="no-stock out-of-stock" style="color: var(--primary-color);">
@@ -95,7 +103,7 @@
 		<div class="mt-6 mb-5">
 			<div class="mb-4 d-flex">
 				<!-- Add to Cart -->
-				{% if product_info.price and (cart_settings.allow_items_not_in_stock or product_info.get("in_stock")) %}
+				{% if not sold_out and product_info.price and (cart_settings.allow_items_not_in_stock or product_info.get("in_stock")) %}
 					<a href="/cart" class="btn btn-light btn-view-in-cart hidden mr-2 font-md"
 						role="button">
 						{{  _("View in Cart") if cart_settings.enable_checkout else _("View in Quote") }}
