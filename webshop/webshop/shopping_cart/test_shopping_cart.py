@@ -7,7 +7,7 @@ import unittest
 import frappe
 from erpnext.accounts.doctype.tax_rule.tax_rule import ConflictingTaxRule
 from frappe.tests.utils import change_settings
-from frappe.utils import add_months, cint, nowdate
+from frappe.utils import add_months, cint, get_email_address, nowdate
 
 from webshop.webshop.doctype.website_item.website_item import make_website_item
 from webshop.webshop.shopping_cart.cart import (
@@ -59,7 +59,7 @@ class TestShoppingCart(unittest.TestCase):
 			quotation.contact_person,
 			frappe.db.get_value("Contact", dict(email_id="test_contact_two_customer@example.com")),
 		)
-		self.assertEqual(quotation.contact_email, frappe.session.user)
+		self.assertEqual(quotation.contact_email, get_email_address())
 
 		return quotation
 
@@ -70,7 +70,7 @@ class TestShoppingCart(unittest.TestCase):
 			quotation = _get_cart_quotation(party=party)
 			self.assertEqual(quotation.quotation_to, "Customer")
 			self.assertEqual(quotation.party_name, customer_name)
-			self.assertEqual(quotation.contact_email, frappe.session.user)
+			self.assertEqual(quotation.contact_email, get_email_address())
 			return quotation
 
 		quotation = validate_quotation(customer)
