@@ -42,6 +42,10 @@ body.product-page {
 	}
 }
 
+[dir="rtl"] .section-carousel .carousel-control > svg {
+	transform: scaleX(-1);
+}
+
 .carousel-body {
 	position: absolute;
 	top: 0;
