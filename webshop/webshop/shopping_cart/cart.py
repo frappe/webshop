@@ -265,12 +265,10 @@ def create_lead_for_item_inquiry(lead, subject, message):
 
 	lead_doc.set("lead_owner", "")
 
-	if not frappe.db.exists("Lead Source", "Product Inquiry"):
-		frappe.get_doc({"doctype": "Lead Source", "source_name": "Product Inquiry"}).insert(
-			ignore_permissions=True
-		)
+	if not frappe.db.exists("UTM Source", "Product Inquiry"):
+		frappe.get_doc({"doctype": "UTM Source", "name": "Product Inquiry"}).insert(ignore_permissions=True)
 
-	lead_doc.set("source", "Product Inquiry")
+	lead_doc.set("utm_source", "Product Inquiry")
 
 	try:
 		lead_doc.save(ignore_permissions=True)
