@@ -17,7 +17,7 @@ def execute(doc, method=None):
 
 	use_for_cart = frappe.db.get_value("Tax Rule", {"use_for_shopping_cart": 1, "name": ["!=", doc.name]})
 
-	if not use_for_cart:
+	if use_for_cart:
 		return
 
 	doc.use_for_shopping_cart = 1
