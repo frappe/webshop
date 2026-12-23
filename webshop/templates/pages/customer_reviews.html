@@ -16,7 +16,7 @@
 				<!-- Write a Review for legitimate users -->
 				{% if frappe.session.user != "Guest" and user_is_customer %}
 					<button class="btn btn-write-review"
-						data-web-item="{{ web_item }}">
+						data-web-item="{{ web_item | e }}">
 						{{ _("Write a Review") }}
 					</button>
 				{% endif %}
@@ -34,7 +34,7 @@
 
 				{% if not reviews | len >= total_reviews %}
 					<button class="btn btn-light btn-view-more mr-2 mt-4 mb-4 w-30"
-						data-web-item="{{ web_item }}">
+						data-web-item="{{ web_item | e }}">
 						{{ _("View More") }}
 					</button>
 				{% endif %}
