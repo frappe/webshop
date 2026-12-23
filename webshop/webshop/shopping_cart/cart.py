@@ -761,7 +761,7 @@ def show_terms(doc):
 
 
 @frappe.whitelist(allow_guest=True)
-def apply_coupon_code(applied_code, applied_referral_sales_partner):
+def apply_coupon_code(applied_code: str, applied_referral_sales_partner: str | None):
 	quotation = True
 
 	if not applied_code:
