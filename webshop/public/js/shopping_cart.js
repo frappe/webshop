@@ -99,10 +99,10 @@ $.extend(shopping_cart, {
 				},
 				btn: opts.btn,
 				callback: function (r) {
-					shopping_cart.unfreeze();
 					shopping_cart.set_cart_count(true);
 					if (opts.callback) opts.callback(r);
 				},
+				always: () => shopping_cart.unfreeze(),
 			});
 		}
 	},
