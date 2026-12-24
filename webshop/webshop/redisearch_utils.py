@@ -5,6 +5,7 @@ import json
 
 import frappe
 from frappe import _
+from frappe.utils import cint
 from frappe.utils.redis_wrapper import RedisWrapper
 from redis import ResponseError
 from redis.commands.search.field import TagField, TextField
@@ -20,6 +21,7 @@ WEBSITE_ITEM_INDEX = "website_items_index"
 WEBSITE_ITEM_KEY_PREFIX = "website_item:"
 WEBSITE_ITEM_NAME_AUTOCOMPLETE = "website_items_name_dict"
 WEBSITE_ITEM_CATEGORY_AUTOCOMPLETE = "website_items_category_dict"
+INDEX_REBUILD_JOB = "website_items_index_rebuild"
 
 
 def get_indexable_web_fields():
@@ -63,6 +65,28 @@ def if_redisearch_enabled(function):
 
 def make_key(key):
 	return frappe.cache().make_key(key)
+
+
+def is_index_empty():
+	"Return True if the index is missing or has no items, for example after a Redis restart."
+	try:
+		return not cint(frappe.cache.ft(WEBSITE_ITEM_INDEX).info().get("num_docs"))
+	except ResponseError:
+		return True
+
+
+def queue_index_rebuild():
+	"Rebuild the index in the background. Searches ask for this, so do it once in five minutes at most."
+	if frappe.cache.get_value(INDEX_REBUILD_JOB, expires=True):
+		return
+
+	frappe.cache.set_value(INDEX_REBUILD_JOB, 1, expires_in_sec=300)
+	frappe.enqueue(
+		"webshop.webshop.redisearch_utils.create_website_items_index",
+		queue="long",
+		job_id=INDEX_REBUILD_JOB,
+		deduplicate=True,
+	)
 
 
 @if_redisearch_enabled
@@ -140,8 +164,12 @@ def create_web_item_map(website_item_doc):
 
 @if_redisearch_enabled
 def update_index_for_item(website_item_doc):
-	# Reinsert to Cache
-	insert_item_to_index(website_item_doc)
+	if website_item_doc.published:
+		# Reinsert to Cache
+		insert_item_to_index(website_item_doc)
+	else:
+		delete_item_from_index(website_item_doc)
+
 	define_autocomplete_dictionary()
 
 
@@ -151,7 +179,7 @@ def delete_item_from_index(website_item_doc):
 	key = get_cache_key(website_item_doc.name)
 
 	try:
-		cache.delete(key)
+		cache.delete(make_key(key))
 	except Exception:
 		raise_redisearch_error()
 
@@ -162,8 +190,19 @@ def delete_item_from_index(website_item_doc):
 @if_redisearch_enabled
 def delete_from_ac_dict(website_item_doc):
 	"""Removes this items's name from autocomplete dictionary"""
+	# names are not unique, keep the suggestion if another item still needs it
+	if frappe.db.exists(
+		"Website Item",
+		{
+			"web_item_name": website_item_doc.web_item_name,
+			"published": 1,
+			"name": ("!=", website_item_doc.name),
+		},
+	):
+		return
+
 	ac = frappe.cache().ft()
-	ac.sugdel(website_item_doc.web_item_name)
+	ac.sugdel(WEBSITE_ITEM_NAME_AUTOCOMPLETE, website_item_doc.web_item_name)
 
 
 @if_redisearch_enabled
@@ -222,15 +261,22 @@ def create_item_groups_autocomplete_dict():
 
 @if_redisearch_enabled
 def reindex_all_web_items():
+	cache = frappe.cache()
+	stale_keys = set(cache.get_keys(WEBSITE_ITEM_KEY_PREFIX))
+
 	items = frappe.get_all("Website Item", fields=get_fields_indexed(), filters={"published": True})
 
-	cache = frappe.cache()
 	for item in items:
 		web_item = create_web_item_map(item)
 		key = make_key(get_cache_key(item.name))
 
 		for field, value in web_item.items():
 			super(RedisWrapper, cache).hset(key, field, value)
+
+		stale_keys.discard(key)
+
+	# items that were deleted or unpublished while redisearch was disabled
+	cache.delete_value(list(stale_keys), make_keys=False)
 
 
 def get_cache_key(name):

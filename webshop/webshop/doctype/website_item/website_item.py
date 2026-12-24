@@ -77,8 +77,11 @@ class WebsiteItem(WebsiteGenerator):
 
 	def on_trash(self):
 		super().on_trash()
-		delete_item_from_index(self)
 		self.publish_unpublish_desk_item(publish=False)
+
+	def after_delete(self):
+		# not in on_trash, the delete can still be refused there because of a link
+		delete_item_from_index(self)
 
 	def validate_duplicate_website_item(self):
 		existing_web_item = frappe.db.exists("Website Item", {"item_code": self.item_code})

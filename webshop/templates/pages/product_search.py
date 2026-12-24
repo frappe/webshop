@@ -5,6 +5,7 @@ import json
 
 import frappe
 from frappe.utils import cint, cstr
+from redis import ResponseError
 from redis.commands.search.query import Query
 
 from webshop.webshop.doctype.override_doctype.item_group import get_item_for_list_in_html
@@ -12,7 +13,9 @@ from webshop.webshop.redisearch_utils import (
 	WEBSITE_ITEM_CATEGORY_AUTOCOMPLETE,
 	WEBSITE_ITEM_INDEX,
 	WEBSITE_ITEM_NAME_AUTOCOMPLETE,
+	is_index_empty,
 	is_redisearch_enabled,
+	queue_index_rebuild,
 )
 from webshop.webshop.shopping_cart.product_info import set_product_info_for_website
 
@@ -84,11 +87,41 @@ def product_search(query, limit=10, fuzzy_search=True):
 		search_results["results"] = get_product_data(query, 0, limit)
 		return search_results
 
-	if not query:
+	if not query or not clean_up_query(query).strip():
 		return search_results
 
+	results = search_index(query, limit, fuzzy_search)
+	if results is None:
+		# The index can't answer, query db
+		search_results["from_redisearch"] = False
+		search_results["results"] = get_product_data(query, 0, limit)
+		return search_results
+
+	search_results["results"] = sorted(results, key=lambda k: frappe.utils.cint(k["ranking"]), reverse=True)
+
+	return search_results
+
+
+def search_index(query, limit, fuzzy_search):
+	"Return the matching items, or None if the index is lost or fails."
+	results = None
+
+	try:
+		results = get_products_from_index(clean_up_query(query), limit, fuzzy_search)
+	except ResponseError:
+		if not is_index_empty():
+			frappe.log_error("Redisearch Error", defer_insert=True)
+			return
+
+	if not results and is_index_empty():
+		queue_index_rebuild()
+		return
+
+	return results
+
+
+def get_products_from_index(query, limit, fuzzy_search):
 	redis = frappe.cache()
-	query = clean_up_query(query)
 
 	# TODO: Check perf/correctness with Suggestions & Query vs only Query
 	# TODO: Use Levenshtein Distance in Query (max=3)
@@ -109,12 +142,7 @@ def product_search(query, limit=10, fuzzy_search=True):
 	q = Query(query_string)
 	results = redisearch.search(q)
 
-	search_results["results"] = list(map(convert_to_dict, results.docs))
-	search_results["results"] = sorted(
-		search_results["results"], key=lambda k: frappe.utils.cint(k["ranking"]), reverse=True
-	)
-
-	return search_results
+	return [convert_to_dict(d) for d in results.docs]
 
 
 def clean_up_query(query):
@@ -131,12 +159,7 @@ def get_category_suggestions(query):
 
 	if not is_redisearch_enabled():
 		# Redisearch module not enabled, query db
-		categories = frappe.db.get_all(
-			"Item Group",
-			filters={"name": ["like", "%{0}%".format(query)], "show_in_website": 1},
-			fields=["name", "route"],
-		)
-		search_results["results"] = categories
+		search_results["results"] = get_categories_from_db(query)
 		return search_results
 
 	if not query:
@@ -145,8 +168,21 @@ def get_category_suggestions(query):
 	ac = frappe.cache().ft()
 	suggestions = ac.sugget(WEBSITE_ITEM_CATEGORY_AUTOCOMPLETE, query, num=10, with_payloads=True)
 
+	if not suggestions and not ac.suglen(WEBSITE_ITEM_CATEGORY_AUTOCOMPLETE):
+		# The suggestions are lost, query db
+		search_results["results"] = get_categories_from_db(query)
+		return search_results
+
 	results = [json.loads(s.payload) for s in suggestions]
 
 	search_results["results"] = results
 
 	return search_results
+
+
+def get_categories_from_db(query):
+	return frappe.db.get_all(
+		"Item Group",
+		filters={"name": ["like", "%{0}%".format(query)], "show_in_website": 1},
+		fields=["name", "route"],
+	)

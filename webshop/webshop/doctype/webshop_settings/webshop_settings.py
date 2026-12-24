@@ -8,7 +8,6 @@ from frappe.utils import comma_and, flt, unique
 
 from webshop.webshop.redisearch_utils import (
 	create_website_items_index,
-	define_autocomplete_dictionary,
 	get_indexable_web_fields,
 	is_search_module_loaded,
 )
@@ -35,20 +34,6 @@ class WebshopSettings(Document):
 			self.validate_price_list_exchange_rate()
 
 		frappe.clear_document_cache("Webshop Settings", "Webshop Settings")
-
-		self.is_redisearch_enabled_pre_save = frappe.db.get_single_value(
-			"Webshop Settings", "is_redisearch_enabled"
-		)
-
-	def after_save(self):
-		self.create_redisearch_indexes()
-
-	def create_redisearch_indexes(self):
-		# if redisearch is enabled (value changed) create indexes and dictionary
-		value_changed = self.is_redisearch_enabled != self.is_redisearch_enabled_pre_save
-		if self.is_redisearch_loaded and self.is_redisearch_enabled and value_changed:
-			define_autocomplete_dictionary()
-			create_website_items_index()
 
 	@staticmethod
 	def validate_field_filters(filter_fields, enable_field_filters):
@@ -147,15 +132,9 @@ class WebshopSettings(Document):
 		return self.get_name_from_territory(shipping_territory, "shipping_rules", "shipping_rule")
 
 	def on_change(self):
-		old_doc = self.get_doc_before_save()
-
-		if old_doc:
-			old_fields = old_doc.search_index_fields
-			new_fields = self.search_index_fields
-
-			# if search index fields get changed
-			if not (new_fields == old_fields):
-				create_website_items_index()
+		# if redisearch gets enabled or search index fields get changed
+		if self.has_value_changed("is_redisearch_enabled") or self.has_value_changed("search_index_fields"):
+			create_website_items_index()
 
 
 def validate_cart_settings(doc=None, method=None):
