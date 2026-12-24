@@ -396,7 +396,7 @@
 				{% if price.get('formatted_mrp') %}
 					<br>
 					<span class="striked-item-price">
-						<s>MRP {{ _(price.formatted_mrp) }}</s>
+						<s>{{ _("MRP") }} {{ price.formatted_mrp }}</s>
 					</span>
 					<span class="in-green">
 						- {{ price.get('formatted_discount_percent') or price.get('formatted_discount_rate')}}
