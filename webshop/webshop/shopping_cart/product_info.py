@@ -23,6 +23,10 @@ def get_product_info_for_website(item_code, skip_quotation_creation=False):
 		# return settings even if cart is disabled
 		return frappe._dict({"product_info": {}, "cart_settings": cart_settings})
 
+	variant_of = frappe.get_cached_value("Item", item_code, "variant_of")
+	if not frappe.db.exists("Website Item", {"item_code": ("in", [item_code, variant_of]), "published": 1}):
+		return frappe._dict({"product_info": {}, "cart_settings": cart_settings})
+
 	cart_quotation = frappe._dict()
 	if not skip_quotation_creation:
 		cart_quotation = _get_cart_quotation()
@@ -67,13 +71,14 @@ def get_product_info_for_website(item_code, skip_quotation_creation=False):
 		if stock_status.on_backorder:
 			product_info["on_backorder"] = True
 		else:
-			product_info["stock_qty"] = stock_status.stock_qty
 			product_info["in_stock"] = (
 				stock_status.in_stock
 				if stock_status.is_stock_item
 				else get_non_stock_item_status(item_code, "website_warehouse")
 			)
 			product_info["show_stock_qty"] = show_quantity_in_website()
+			if product_info["show_stock_qty"]:
+				product_info["stock_qty"] = stock_status.stock_qty
 
 	if product_info["price"]:
 		if frappe.session.user != "Guest":
