@@ -20,7 +20,7 @@
 				<!-- Striked Price and Discount  -->
 				{% if price_info.formatted_mrp %}
 					<small itemprop="highPrice" class="formatted-price">
-						<s>MRP {{ price_info.formatted_mrp }}</s>
+						<s>{{ _("MRP") }} {{ price_info.formatted_mrp }}</s>
 					</small>
 					<small class="ml-1 formatted-price in-green">
 						-{{ price_info.get("formatted_discount_percent") or price_info.get("formatted_discount_rate")}}
