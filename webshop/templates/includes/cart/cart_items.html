@@ -24,7 +24,7 @@
 			<div class="d-flex">
 				<div class="cart-item-image mr-4">
 					{% if d.thumbnail %}
-						{{ product_image(d.thumbnail, alt="d.web_item_name", no_border=True) }}
+						{{ product_image(d.thumbnail, alt=d.web_item_name or d.item_name, no_border=True) }}
 					{% else %}
 						<div class = "no-image-cart-item">
 							{{ frappe.utils.get_abbr(d.web_item_name) or "NA" }}
@@ -62,16 +62,16 @@
 				{% set disabled = 'disabled' if d.is_free_item else '' %}
 				<div class="input-group number-spinner mt-1 mb-4">
 					<span class="input-group-prepend d-sm-inline-block">
-						<button class="btn cart-btn" data-dir="dwn" {{ disabled }}>
+						<button class="btn cart-btn" data-dir="dwn" aria-label="{{ _("Decrease quantity") }}" {{ disabled }}>
 							{{ '–' if not d.is_free_item else ''}}
 						</button>
 					</span>
 
 					<input class="form-control text-center cart-qty" value="{{ d.get_formatted('qty') }}" data-item-code="{{ d.item_code }}"
-						style="max-width: 70px;" {{ disabled }}>
+						aria-label="{{ _("Quantity") }}" style="max-width: 70px;" {{ disabled }}>
 
 					<span class="input-group-append d-sm-inline-block">
-						<button class="btn cart-btn" data-dir="up" {{ disabled }}>
+						<button class="btn cart-btn" data-dir="up" aria-label="{{ _("Increase quantity") }}" {{ disabled }}>
 							{{ '+' if not d.is_free_item else ''}}
 						</button>
 					</span>
@@ -79,7 +79,7 @@
 
 				<div>
 					{% if not d.is_free_item %}
-						<div class="remove-cart-item column-sm-view d-flex" data-item-code="{{ d.item_code }}">
+						<button type="button" class="remove-cart-item column-sm-view d-flex p-0" data-item-code="{{ d.item_code }}" aria-label="{{ _("Remove") }}">
 							<span>
 								<svg class="icon sm remove-cart-item-logo"
 									width="18" height="18" viewBox="0 0 18 18"
@@ -87,7 +87,7 @@
 									<path fill-rule="evenodd" clip-rule="evenodd" d="M4.146 11.217a.5.5 0 1 0 .708.708l3.182-3.182 3.181 3.182a.5.5 0 1 0 .708-.708l-3.182-3.18 3.182-3.182a.5.5 0 1 0-.708-.708l-3.18 3.181-3.183-3.182a.5.5 0 0 0-.708.708l3.182 3.182-3.182 3.181z" stroke-width="0"></path>
 								</svg>
 							</span>
-						</div>
+						</button>
 					{% endif %}
 					</div>
 			</div>
