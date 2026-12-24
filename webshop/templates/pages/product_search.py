@@ -56,7 +56,7 @@ def get_product_data(search=None, start=0, limit=12):
 
 	# order by
 	query += """ ORDER BY ranking desc, modified desc limit %s offset %s""" % (
-		cint(limit),
+		min(max(cint(limit), 0), 100),
 		cint(start),
 	)
 
@@ -96,7 +96,7 @@ def product_search(query, limit=10, fuzzy_search=True):
 	suggestions = redisearch.sugget(
 		WEBSITE_ITEM_NAME_AUTOCOMPLETE,
 		query,
-		num=limit,
+		num=min(max(cint(limit), 0), 100),
 		fuzzy=fuzzy_search and len(query) > 3,
 	)
 
