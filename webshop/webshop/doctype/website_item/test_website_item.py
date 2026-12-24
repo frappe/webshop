@@ -296,7 +296,7 @@ class TestWebsiteItem(unittest.TestCase):
 		frappe.set_user("Administrator")
 
 		create_regular_web_item()
-		setup_webshop_settings({"show_stock_availability": 1})
+		setup_webshop_settings({"show_stock_availability": 1, "show_quantity_in_website": 1})
 
 		frappe.local.shopping_cart_settings = None
 		data = get_product_info_for_website(item_code, skip_quotation_creation=True)
@@ -344,7 +344,7 @@ class TestWebsiteItem(unittest.TestCase):
 
 		frappe.set_user("Administrator")
 		create_regular_web_item()
-		setup_webshop_settings({"show_stock_availability": 1})
+		setup_webshop_settings({"show_stock_availability": 1, "show_quantity_in_website": 1})
 		frappe.local.shopping_cart_settings = None
 
 		# set warehouse

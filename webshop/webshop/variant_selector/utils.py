@@ -4,6 +4,7 @@ from frappe.utils import cint, flt
 
 from webshop.webshop.doctype.webshop_settings.webshop_settings import (
 	get_shopping_cart_settings,
+	show_quantity_in_website,
 )
 from webshop.webshop.shopping_cart.cart import _set_price_list
 from webshop.webshop.variant_selector.item_variants_cache import ItemVariantsCacheManager
@@ -185,7 +186,7 @@ def get_next_attribute_and_values(item_code, selected_attributes):
 		elif filtered_items_count == 1:
 			product_id = list(filtered_items)[0]
 
-	if product_id:
+	if product_id and show_quantity_in_website():
 		warehouse = frappe.get_cached_value("Website Item", {"item_code": product_id}, "website_warehouse")
 
 	available_qty = 0.0
