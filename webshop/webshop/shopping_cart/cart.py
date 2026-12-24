@@ -370,6 +370,8 @@ def decorate_quotation_doc(doc):
 		)
 
 		d.warehouse = website_warehouse
+		# the shopper gets this document, so leave out what the item costs
+		d.valuation_rate = d.gross_profit = None
 
 	return doc
 
@@ -794,7 +796,7 @@ def apply_coupon_code(applied_code, applied_referral_sales_partner):
 			with system_permissions():
 				quotation.save()
 
-	return quotation
+	return decorate_quotation_doc(quotation)
 
 
 @frappe.whitelist(allow_guest=True)
@@ -813,4 +815,4 @@ def remove_coupon_code():
 	with system_permissions():
 		quotation.save()
 
-	return quotation
+	return decorate_quotation_doc(quotation)
