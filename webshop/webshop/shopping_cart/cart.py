@@ -9,6 +9,7 @@ from erpnext.accounts.utils import get_account_name
 from frappe import _, throw
 from frappe.contacts.doctype.address.address import get_address_display
 from frappe.contacts.doctype.contact.contact import get_contact_name
+from frappe.rate_limiter import rate_limit
 from frappe.utils import cint, cstr, flt, get_email_address, get_fullname
 from frappe.utils.nestedset import get_root_of
 
@@ -761,6 +762,7 @@ def show_terms(doc):
 
 
 @frappe.whitelist(allow_guest=True)
+@rate_limit(limit=20, seconds=60 * 60)
 def apply_coupon_code(applied_code, applied_referral_sales_partner):
 	quotation = True
 
