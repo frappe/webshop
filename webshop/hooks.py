@@ -71,6 +71,13 @@ doc_events = {
 	},
 }
 
+# The search index is built from these keys, frappe.clear_cache() must not erase them
+persistent_cache_keys = [
+	"website_item:*",
+	"website_items_name_dict",
+	"website_items_category_dict",
+]
+
 has_website_permission = {
 	"Website Item": "webshop.webshop.doctype.website_item.website_item.has_website_permission_for_website_item",
 	"Item Group": "webshop.webshop.doctype.website_item.website_item.has_website_permission_for_item_group",
