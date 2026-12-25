@@ -7,16 +7,9 @@ from frappe.utils import get_url
 
 class PaymentRequest(OriginalPaymentRequest):
 	def on_payment_authorized(self, status=None):
-		if not status:
-			return
+		super().on_payment_authorized(status)
 
-		if status not in ("Authorized", "Completed"):
-			return
-
-		if not hasattr(frappe.local, "session"):
-			return
-
-		if frappe.local.session.user == "Guest":
+		if status not in ("Authorized", "Completed") or frappe.session.user == "Guest":
 			return
 
 		cart_settings = frappe.get_doc("Webshop Settings")
@@ -35,8 +28,6 @@ class PaymentRequest(OriginalPaymentRequest):
 					"My Account": "/me",
 				}
 			).get(success_url, "/me")
-
-		self.set_as_paid()
 
 		return redirect_to
 
