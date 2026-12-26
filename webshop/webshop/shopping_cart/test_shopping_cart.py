@@ -12,8 +12,10 @@ from frappe.utils import add_months, cint, get_email_address, nowdate
 from webshop.webshop.doctype.website_item.website_item import make_website_item
 from webshop.webshop.shopping_cart.cart import (
 	_get_cart_quotation,
+	apply_coupon_code,
 	get_cart_quotation,
 	get_party,
+	remove_coupon_code,
 	request_for_quotation,
 	update_cart,
 )
@@ -131,6 +133,41 @@ class TestShoppingCart(unittest.TestCase):
 		self.assertEqual(quotation.get("items")[0].amount, 20)
 		self.assertEqual(quotation.net_total, 20)
 		self.assertEqual(len(quotation.get("items")), 1)
+
+	def test_remove_coupon_code_keeps_other_pricing_rules(self):
+		# first, add to cart
+		self.test_add_to_cart()
+		customer_user = frappe.session.user
+
+		frappe.set_user("Administrator")
+		create_pricing_rule("_Test Offer", discount_percentage=10)
+		coupons = {
+			"_TEST-PERCENT": {"discount_percentage": 50},
+			"_TEST-AMOUNT": {"rate_or_discount": "Discount Amount", "discount_amount": 3},
+			"_TEST-CART": {"apply_on": "Transaction", "items": [], "discount_percentage": 50},
+		}
+		for code, values in coupons.items():
+			create_coupon_code(code, **values)
+		frappe.set_user(customer_user)
+
+		# the offer without a coupon: 9 + 20
+		update_cart("_Test Item", 1)
+		self.assertEqual(self.test_get_cart_customer("_Test Customer 2").grand_total, 29)
+
+		for code in coupons:
+			with self.subTest(code):
+				self.assertLess(apply_coupon_code(code, None).grand_total, 29)
+
+				remove_coupon_code()
+				quotation = self.test_get_cart_customer("_Test Customer 2")
+				self.assertFalse(quotation.coupon_code)
+				self.assertEqual(quotation.get("items")[0].rate, 9)
+				self.assertEqual(quotation.grand_total, 29)
+
+				# the offer still applies when the cart changes
+				update_cart("_Test Item", 2)
+				self.assertEqual(self.test_get_cart_customer("_Test Customer 2").grand_total, 38)
+				update_cart("_Test Item", 1)
 
 	@unittest.skip("Flaky in CI")
 	def test_tax_rule(self):
@@ -373,6 +410,35 @@ def create_address_and_contact(**kwargs):
 		contact.add_email(kwargs.get("email") or "test_contact_customer@example.com", is_primary=True)
 		contact.add_phone(kwargs.get("phone") or "+91 0000000000", is_primary_phone=True)
 		contact.insert()
+
+
+def create_pricing_rule(title, **values):
+	return frappe.get_doc(
+		{
+			"doctype": "Pricing Rule",
+			"title": title,
+			"company": "_Test Company",
+			"currency": "INR",
+			"selling": 1,
+			"apply_on": "Item Code",
+			"items": [{"item_code": "_Test Item"}],
+			"rate_or_discount": "Discount Percentage",
+			**values,
+		}
+	).insert()
+
+
+def create_coupon_code(code, **values):
+	pricing_rule = create_pricing_rule(code, coupon_code_based=1, has_priority=1, priority=2, **values)
+	frappe.get_doc(
+		{
+			"doctype": "Coupon Code",
+			"coupon_name": code,
+			"coupon_code": code,
+			"coupon_type": "Promotional",
+			"pricing_rule": pricing_rule.name,
+		}
+	).insert()
 
 
 test_dependencies = [

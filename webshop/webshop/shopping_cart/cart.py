@@ -805,10 +805,10 @@ def remove_coupon_code():
 	quotation.flags.ignore_permissions = True
 
 	# reset discount amount if coupon code is removed (on desk it is done in client side)
-	# as we are enabling ignore_pricing_rule, so we also need to manually reset discount percentage
 	quotation.discount_amount = 0
 	quotation.additional_discount_percentage = 0
-	quotation.ignore_pricing_rule = 1
+	# other pricing rules still apply without the coupon
+	quotation.ignore_pricing_rule = 0
 
 	with system_permissions():
 		quotation.save()
